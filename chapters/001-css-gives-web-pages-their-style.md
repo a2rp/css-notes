@@ -1,4 +1,4 @@
-| [Previous: All chapters](./) | [Next: All chapters](./) |
+| [Previous: All chapters](../) | [Next: Read CSS Rules with Clear Syntax](002-read-css-rules-with-clear-syntax.md) |
 | --- | ---: |
 
 # 001 - CSS Gives Web Pages Their Style
@@ -408,5 +408,5 @@ Keep one HTML file and make two CSS versions for it. One should feel like a brig
 - Internal CSS goes in a `<style>` element, while inline CSS goes in a `style` attribute.
 - HTML provides the content, CSS presents it, and JavaScript can add behavior.
 
-| [Previous: All chapters](./) | [Next: All chapters](./) |
+| [Previous: All chapters](../) | [Next: Read CSS Rules with Clear Syntax](002-read-css-rules-with-clear-syntax.md) |
 | --- | ---: |
