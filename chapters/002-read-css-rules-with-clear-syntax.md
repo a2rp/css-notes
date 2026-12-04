@@ -1,4 +1,4 @@
-| [Previous: CSS Gives Web Pages Their Style](001-css-gives-web-pages-their-style.md) | [Next: All chapters](../) |
+| [Previous: CSS Gives Web Pages Their Style](001-css-gives-web-pages-their-style.md) | [Next: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) |
 | --- | ---: |
 
 # 002 - Read CSS Rules with Clear Syntax
@@ -299,5 +299,5 @@ Write a rule with three declarations, one with an invalid value. Predict which s
 - CSS comments use `/*` and `*/`.
 - A browser usually ignores an invalid declaration while keeping other valid declarations in the rule.
 
-| [Previous: CSS Gives Web Pages Their Style](001-css-gives-web-pages-their-style.md) | [Next: All chapters](../) |
+| [Previous: CSS Gives Web Pages Their Style](001-css-gives-web-pages-their-style.md) | [Next: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) |
 | --- | ---: |
