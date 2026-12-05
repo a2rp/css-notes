@@ -1,4 +1,4 @@
-| [Previous: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) | [Next: All chapters](../) |
+| [Previous: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) | [Next: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) |
 | --- | ---: |
 
 # 049 - Use Common System Font Choices
@@ -121,5 +121,5 @@ Choose separate stacks for headings, paragraphs, and code. Keep the number of fa
 - `system-ui` uses the platform's interface font.
 - Form controls can use `font: inherit` to match surrounding text.
 
-| [Previous: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) | [Next: All chapters](../) |
+| [Previous: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) | [Next: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) |
 | --- | ---: |
