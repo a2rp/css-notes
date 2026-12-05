@@ -1,4 +1,4 @@
-| [Previous: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) | [Next: All chapters](../) |
+| [Previous: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) | [Next: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) |
 | --- | ---: |
 
 # 034 - Understand the CSS Box Model
@@ -121,5 +121,5 @@ Build a compact article layout using a consistent padding scale inside component
 - Margin sits outside and can collapse vertically in normal block flow.
 - Developer tools can show which box area contributes to a sizing issue.
 
-| [Previous: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) | [Next: All chapters](../) |
+| [Previous: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) | [Next: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) |
 | --- | ---: |
