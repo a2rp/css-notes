@@ -1,4 +1,4 @@
-| [Previous: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) | [Next: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) |
 | --- | ---: |
 
 # 021 - Build a Color Study Page
@@ -175,5 +175,5 @@ For every color in your page, document its role, its CSS notation, and which tex
 - Swatch labels need text, not color alone.
 - Layered backgrounds should have fallbacks and readable content.
 
-| [Previous: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) | [Next: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) |
 | --- | ---: |
