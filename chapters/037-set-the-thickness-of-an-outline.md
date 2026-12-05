@@ -1,4 +1,4 @@
-| [Previous: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) | [Next: All chapters](../) |
+| [Previous: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) | [Next: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) |
 | --- | ---: |
 
 # 037 - Set the Thickness of an Outline
@@ -97,5 +97,5 @@ Use the same color and style with three widths. Measure the layout box before an
 - Lengths are more predictable than width keywords.
 - Outlines do not reserve space and can overlap or be clipped.
 
-| [Previous: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) | [Next: All chapters](../) |
+| [Previous: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) | [Next: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) |
 | --- | ---: |
