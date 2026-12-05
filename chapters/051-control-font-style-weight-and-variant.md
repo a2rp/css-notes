@@ -1,4 +1,4 @@
-| [Previous: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) | [Next: All chapters](../) |
+| [Previous: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) | [Next: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) |
 | --- | ---: |
 
 # 051 - Control Font Style, Weight, and Variant
@@ -107,5 +107,5 @@ Start with decorative `<b>` and `<i>` elements used everywhere. Replace meaningf
 - `font-variant: small-caps` changes the display of lowercase letters when supported.
 - Use semantic emphasis elements when emphasis carries meaning.
 
-| [Previous: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) | [Next: All chapters](../) |
+| [Previous: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) | [Next: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) |
 | --- | ---: |
