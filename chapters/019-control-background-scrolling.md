@@ -1,4 +1,4 @@
-| [Previous: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) | [Next: All chapters](../) |
+| [Previous: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) | [Next: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) |
 | --- | ---: |
 
 # 019 - Control Background Scrolling
@@ -121,5 +121,5 @@ Create a background where attachment, position, and size are all specified. Chan
 - Attachment, size, and position control different aspects of a background.
 - Test fixed backgrounds across devices and keep content readable.
 
-| [Previous: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) | [Next: All chapters](../) |
+| [Previous: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) | [Next: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) |
 | --- | ---: |
