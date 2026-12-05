@@ -1,4 +1,4 @@
-| [Previous: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) | [Next: All chapters](../) |
+| [Previous: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) | [Next: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) |
 | --- | ---: |
 
 # 039 - Combine Outline Settings with Shorthand
@@ -110,5 +110,5 @@ Create a card with a border and a focusable action. Use the border for the card 
 - Shorthand resets omitted related values.
 - Do not remove focus outlines without providing a clear replacement.
 
-| [Previous: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) | [Next: All chapters](../) |
+| [Previous: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) | [Next: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) |
 | --- | ---: |
