@@ -1,4 +1,4 @@
-| [Previous: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) | [Next: All chapters](../) |
+| [Previous: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) | [Next: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) |
 | --- | ---: |
 
 # 030 - Add Space Inside Elements with Padding
@@ -117,5 +117,5 @@ Build a fixed-width content-box panel with padding and a border. Calculate its r
 - Padding contributes to declared dimensions under `content-box` sizing.
 - Logical padding properties adapt to writing direction.
 
-| [Previous: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) | [Next: All chapters](../) |
+| [Previous: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) | [Next: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) |
 | --- | ---: |
