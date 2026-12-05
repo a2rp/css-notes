@@ -1,4 +1,4 @@
-| [Previous: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) | [Next: All chapters](../) |
+| [Previous: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) | [Next: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) |
 | --- | ---: |
 
 # 005 - Practice Choosing CSS Selectors
@@ -170,5 +170,5 @@ Create at least four intentional mismatches between class or id values in HTML a
 - Match the spelling and punctuation of HTML class and id values exactly.
 - Prefer simple selectors that make the styling intent easy to understand.
 
-| [Previous: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) | [Next: All chapters](../) |
+| [Previous: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) | [Next: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) |
 | --- | ---: |
