@@ -1,4 +1,4 @@
-| [Previous: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) | [Next: All chapters](../) |
+| [Previous: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) | [Next: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) |
 | --- | ---: |
 
 # 017 - Place Images Behind CSS Content
@@ -132,5 +132,5 @@ Place a heading over a photo and test a solid overlay, gradient overlay, and no 
 - Add fallback color, size, and position as needed.
 - Background images are decorative; meaningful images belong in HTML with alternative text.
 
-| [Previous: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) | [Next: All chapters](../) |
+| [Previous: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) | [Next: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) |
 | --- | ---: |
