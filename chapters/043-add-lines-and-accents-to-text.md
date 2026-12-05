@@ -1,4 +1,4 @@
-| [Previous: Align Text for Clear Reading](042-align-text-for-clear-reading.md) | [Next: All chapters](../) |
+| [Previous: Align Text for Clear Reading](042-align-text-for-clear-reading.md) | [Next: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) |
 | --- | ---: |
 
 # 043 - Add Lines and Accents to Text
@@ -101,5 +101,5 @@ Build a short article with links in paragraphs and navigation. Ensure each link 
 - Keep links recognizable when changing their decoration.
 - Text decoration follows words; borders belong to element boxes.
 
-| [Previous: Align Text for Clear Reading](042-align-text-for-clear-reading.md) | [Next: All chapters](../) |
+| [Previous: Align Text for Clear Reading](042-align-text-for-clear-reading.md) | [Next: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) |
 | --- | ---: |
