@@ -1,4 +1,4 @@
-| [Previous: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) | [Next: All chapters](../) |
+| [Previous: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) | [Next: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) |
 | --- | ---: |
 
 # 032 - Set Element Width and Height
@@ -120,5 +120,5 @@ Build two equal-width panels with padding and borders. Use different box-sizing 
 - `min-height` lets a section grow beyond its initial target.
 - Percentage height depends on a definite containing-block height.
 
-| [Previous: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) | [Next: All chapters](../) |
+| [Previous: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) | [Next: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) |
 | --- | ---: |
