@@ -1,4 +1,4 @@
-| [Previous: Use Common System Font Choices](049-use-common-system-font-choices.md) | [Next: All chapters](../) |
+| [Previous: Use Common System Font Choices](049-use-common-system-font-choices.md) | [Next: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) |
 | --- | ---: |
 
 # 050 - Build Reliable Font Fallbacks
@@ -116,5 +116,5 @@ Review a sample page's font declarations. Quote multiword names, remove unnecess
 - Font metrics can change wrapping and component dimensions.
 - Flexible layout helps content survive missing or substituted fonts.
 
-| [Previous: Use Common System Font Choices](049-use-common-system-font-choices.md) | [Next: All chapters](../) |
+| [Previous: Use Common System Font Choices](049-use-common-system-font-choices.md) | [Next: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) |
 | --- | ---: |
