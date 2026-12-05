@@ -1,4 +1,4 @@
-| [Previous: Understand the CSS Box Model](034-understand-the-css-box-model.md) | [Next: All chapters](../) |
+| [Previous: Understand the CSS Box Model](034-understand-the-css-box-model.md) | [Next: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) |
 | --- | ---: |
 
 # 035 - Build a Responsive Collection of Cards
@@ -162,5 +162,5 @@ Create a diagram or written explanation for one card that identifies its content
 - Min-height can align short cards while allowing longer content to grow.
 - Responsive grid minimums should not force narrow screens to overflow.
 
-| [Previous: Understand the CSS Box Model](034-understand-the-css-box-model.md) | [Next: All chapters](../) |
+| [Previous: Understand the CSS Box Model](034-understand-the-css-box-model.md) | [Next: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) |
 | --- | ---: |
