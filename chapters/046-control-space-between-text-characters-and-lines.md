@@ -1,4 +1,4 @@
-| [Previous: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) | [Next: All chapters](../) |
+| [Previous: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) | [Next: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) |
 | --- | ---: |
 
 # 046 - Control Space Between Text Characters and Lines
@@ -119,5 +119,5 @@ Create a long unbroken string and a no-wrap label that overflow their container.
 - `nowrap` and `pre` can overflow; preserve access to long content.
 - Keep spacing adjustments modest so text remains readable.
 
-| [Previous: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) | [Next: All chapters](../) |
+| [Previous: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) | [Next: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) |
 | --- | ---: |
