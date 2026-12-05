@@ -1,4 +1,4 @@
-| [Previous: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) | [Next: All chapters](../) |
+| [Previous: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) | [Next: Place Images Behind CSS Content](017-place-images-behind-css-content.md) |
 | --- | ---: |
 
 # 016 - Set CSS Background Colors and Layers
@@ -125,5 +125,5 @@ Place opaque and translucent panels over light, dark, and photographic surfaces.
 - Multiple background images form layers, with the first layer closest to the viewer.
 - A fallback color and readable foreground content improve resilience.
 
-| [Previous: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) | [Next: All chapters](../) |
+| [Previous: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) | [Next: Place Images Behind CSS Content](017-place-images-behind-css-content.md) |
 | --- | ---: |
