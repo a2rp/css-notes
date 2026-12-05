@@ -1,4 +1,4 @@
-| [Previous: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) | [Next: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) |
 | --- | ---: |
 
 # 027 - Round Element Corners with CSS
@@ -133,5 +133,5 @@ Place an image inside a rounded card and clip the image to the card shape. Add a
 - A slash separates horizontal and vertical radii.
 - `overflow: hidden` can clip children, but may also hide focus outlines.
 
-| [Previous: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) | [Next: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) |
 | --- | ---: |
