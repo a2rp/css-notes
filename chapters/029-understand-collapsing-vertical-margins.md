@@ -1,4 +1,4 @@
-| [Previous: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) | [Next: All chapters](../) |
+| [Previous: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) | [Next: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) |
 | --- | ---: |
 
 # 029 - Understand Collapsing Vertical Margins
@@ -117,5 +117,5 @@ Create a set of cards once in normal block flow and once in grid or flex layout.
 - Parent-child margins can collapse when no separator or formatting context intervenes.
 - Margins between flex and grid items do not collapse; `gap` can express their spacing clearly.
 
-| [Previous: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) | [Next: All chapters](../) |
+| [Previous: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) | [Next: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) |
 | --- | ---: |
