@@ -1,4 +1,4 @@
-| [Previous: Style Text with CSS](041-style-text-with-css.md) | [Next: All chapters](../) |
+| [Previous: Style Text with CSS](041-style-text-with-css.md) | [Next: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) |
 | --- | ---: |
 
 # 042 - Align Text for Clear Reading
@@ -120,5 +120,5 @@ Create a page with one left-to-right paragraph and one right-to-left paragraph. 
 - Center a block with layout and margins, not text alignment.
 - Set direction as document or content metadata when the language requires it.
 
-| [Previous: Style Text with CSS](041-style-text-with-css.md) | [Next: All chapters](../) |
+| [Previous: Style Text with CSS](041-style-text-with-css.md) | [Next: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) |
 | --- | ---: |
