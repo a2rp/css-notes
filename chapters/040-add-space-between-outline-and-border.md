@@ -1,4 +1,4 @@
-| [Previous: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) | [Next: Style Text with CSS](041-style-text-with-css.md) |
 | --- | ---: |
 
 # 040 - Add Space Between an Outline and Its Border
@@ -95,5 +95,5 @@ Create an element with a border and outline. Measure its layout box, then vary o
 - Offset changes the visible footprint, not the layout box.
 - Use margin or layout spacing when actual room between elements is needed.
 
-| [Previous: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) | [Next: Style Text with CSS](041-style-text-with-css.md) |
 | --- | ---: |
