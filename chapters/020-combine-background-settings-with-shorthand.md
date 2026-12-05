@@ -1,4 +1,4 @@
-| [Previous: Control Background Scrolling](019-control-background-scrolling.md) | [Next: All chapters](../) |
+| [Previous: Control Background Scrolling](019-control-background-scrolling.md) | [Next: Build a Color Study Page](021-build-a-color-study-page.md) |
 | --- | ---: |
 
 # 020 - Combine Background Settings with Shorthand
@@ -118,5 +118,5 @@ Review a page with several background declarations. Remove duplicate or conflict
 - The background color is placed after the image layers.
 - A shorthand resets omitted background longhands, so avoid accidental overrides.
 
-| [Previous: Control Background Scrolling](019-control-background-scrolling.md) | [Next: All chapters](../) |
+| [Previous: Control Background Scrolling](019-control-background-scrolling.md) | [Next: Build a Color Study Page](021-build-a-color-study-page.md) |
 | --- | ---: |
