@@ -1,4 +1,4 @@
-| [Previous: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) | [Next: All chapters](../) |
+| [Previous: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) | [Next: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) |
 | --- | ---: |
 
 # 009 - Understand Which CSS Rule Takes Effect
@@ -146,5 +146,5 @@ Build a button styled by a base element rule, a class rule, and a later equal-sp
 - Inline styles and `!important` affect priority; use them deliberately.
 - Inherited properties pass from parent to child unless a local declaration changes them.
 
-| [Previous: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) | [Next: All chapters](../) |
+| [Previous: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) | [Next: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) |
 | --- | ---: |
