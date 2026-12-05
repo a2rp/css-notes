@@ -1,4 +1,4 @@
-| [Previous: Choose Clear CSS Colors](012-choose-clear-css-colors.md) | [Next: All chapters](../) |
+| [Previous: Choose Clear CSS Colors](012-choose-clear-css-colors.md) | [Next: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) |
 | --- | ---: |
 
 # 013 - Mix Red, Green, and Blue into CSS Colors
@@ -122,5 +122,5 @@ Place the same RGB color at 20%, 50%, and 80% alpha over both light and dark sur
 - `rgb()` and `rgba()` can express alpha transparency.
 - A transparent color blends with the content behind it.
 
-| [Previous: Choose Clear CSS Colors](012-choose-clear-css-colors.md) | [Next: All chapters](../) |
+| [Previous: Choose Clear CSS Colors](012-choose-clear-css-colors.md) | [Next: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) |
 | --- | ---: |
