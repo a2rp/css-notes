@@ -1,4 +1,4 @@
-| [Previous: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) | [Next: All chapters](../) |
+| [Previous: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) | [Next: Style Links for Every State](060-style-links-for-every-state.md) |
 | --- | ---: |
 
 # 059 - Use Google Material Symbols in CSS
@@ -182,5 +182,5 @@ Create an icon toolbar and test it with the font request blocked. Describe what 
 - Decorative icons should be hidden from assistive technology.
 - Icon-only controls need an accessible name independent of the font glyph.
 
-| [Previous: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) | [Next: All chapters](../) |
+| [Previous: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) | [Next: Style Links for Every State](060-style-links-for-every-state.md) |
 | --- | ---: |
