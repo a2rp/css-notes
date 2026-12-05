@@ -1,4 +1,4 @@
-| [Previous: Style Individual Border Sides](025-style-individual-border-sides.md) | [Next: All chapters](../) |
+| [Previous: Style Individual Border Sides](025-style-individual-border-sides.md) | [Next: Round Element Corners with CSS](027-round-element-corners-with-css.md) |
 | --- | ---: |
 
 # 026 - Combine Border Settings with Shorthand
@@ -130,5 +130,5 @@ Create a demo with several border declarations. Add comments identifying which s
 - Shorthand declarations reset related values and their order affects overrides.
 - Keep keyboard focus visible when removing a control's border.
 
-| [Previous: Style Individual Border Sides](025-style-individual-border-sides.md) | [Next: All chapters](../) |
+| [Previous: Style Individual Border Sides](025-style-individual-border-sides.md) | [Next: Round Element Corners with CSS](027-round-element-corners-with-css.md) |
 | --- | ---: |
