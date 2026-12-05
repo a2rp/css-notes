@@ -1,4 +1,4 @@
-| [Previous: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) | [Next: All chapters](../) |
+| [Previous: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) | [Next: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) |
 | --- | ---: |
 
 # 054 - Pair Fonts with a Clear Visual Purpose
@@ -112,5 +112,5 @@ Define custom properties for display, body, and code families. Use no more famil
 - Size, weight, line-height, and spacing can create hierarchy without extra families.
 - Add fallbacks for each role and check how the page looks when they are used.
 
-| [Previous: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) | [Next: All chapters](../) |
+| [Previous: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) | [Next: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) |
 | --- | ---: |
