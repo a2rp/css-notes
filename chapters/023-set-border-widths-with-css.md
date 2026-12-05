@@ -1,4 +1,4 @@
-| [Previous: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) | [Next: All chapters](../) |
+| [Previous: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) | [Next: Set Border Colors with CSS](024-set-border-colors-with-css.md) |
 | --- | ---: |
 
 # 023 - Set Border Widths with CSS
@@ -114,5 +114,5 @@ Create a card grid with borders that remain subtle at all sizes. Check for overf
 - Explicit lengths are predictable; width keywords vary by browser.
 - Border width affects box dimensions unless sizing rules account for it.
 
-| [Previous: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) | [Next: All chapters](../) |
+| [Previous: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) | [Next: Set Border Colors with CSS](024-set-border-colors-with-css.md) |
 | --- | ---: |
