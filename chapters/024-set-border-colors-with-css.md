@@ -1,4 +1,4 @@
-| [Previous: Set Border Widths with CSS](023-set-border-widths-with-css.md) | [Next: All chapters](../) |
+| [Previous: Set Border Widths with CSS](023-set-border-widths-with-css.md) | [Next: Style Individual Border Sides](025-style-individual-border-sides.md) |
 | --- | ---: |
 
 # 024 - Set Border Colors with CSS
@@ -120,5 +120,5 @@ Place the same border on light and dark surfaces. Adjust its color or opacity so
 - `currentColor` reuses the element's current text color.
 - State colors should be paired with text or another cue, not used alone.
 
-| [Previous: Set Border Widths with CSS](023-set-border-widths-with-css.md) | [Next: All chapters](../) |
+| [Previous: Set Border Widths with CSS](023-set-border-widths-with-css.md) | [Next: Style Individual Border Sides](025-style-individual-border-sides.md) |
 | --- | ---: |
