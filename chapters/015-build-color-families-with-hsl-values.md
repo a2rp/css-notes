@@ -1,4 +1,4 @@
-| [Previous: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) | [Next: All chapters](../) |
+| [Previous: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) | [Next: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) |
 | --- | ---: |
 
 # 015 - Build Color Families with HSL Values
@@ -115,5 +115,5 @@ Pick a color from a design mockup or your own palette. Create several nearby HSL
 - Change lightness to make a related shade or saturation to make it more muted or vivid.
 - HSL can include alpha transparency.
 
-| [Previous: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) | [Next: All chapters](../) |
+| [Previous: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) | [Next: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) |
 | --- | ---: |
