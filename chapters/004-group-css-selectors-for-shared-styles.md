@@ -1,4 +1,4 @@
-| [Previous: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) | [Next: All chapters](../) |
+| [Previous: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) | [Next: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) |
 | --- | ---: |
 
 # 004 - Group CSS Selectors for Shared Styles
@@ -176,5 +176,5 @@ Create six selector examples using commas and descendant spaces. Beside each rul
 - Group related targets when the declarations represent a meaningful shared style.
 - Give unique differences their own focused rules.
 
-| [Previous: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) | [Next: All chapters](../) |
+| [Previous: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) | [Next: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) |
 | --- | ---: |
