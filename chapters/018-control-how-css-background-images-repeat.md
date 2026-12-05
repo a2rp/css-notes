@@ -1,4 +1,4 @@
-| [Previous: Place Images Behind CSS Content](017-place-images-behind-css-content.md) | [Next: All chapters](../) |
+| [Previous: Place Images Behind CSS Content](017-place-images-behind-css-content.md) | [Next: Control Background Scrolling](019-control-background-scrolling.md) |
 | --- | ---: |
 
 # 018 - Control How CSS Background Images Repeat
@@ -142,5 +142,5 @@ Use a small image tile with `space` or `round`. Resize the component and documen
 - Two-value syntax controls horizontal and vertical repeat independently.
 - Position and size help place a non-repeating decoration precisely.
 
-| [Previous: Place Images Behind CSS Content](017-place-images-behind-css-content.md) | [Next: All chapters](../) |
+| [Previous: Place Images Behind CSS Content](017-place-images-behind-css-content.md) | [Next: Control Background Scrolling](019-control-background-scrolling.md) |
 | --- | ---: |
