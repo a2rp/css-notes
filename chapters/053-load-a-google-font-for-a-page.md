@@ -1,4 +1,4 @@
-| [Previous: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) | [Next: All chapters](../) |
+| [Previous: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) | [Next: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) |
 | --- | ---: |
 
 # 053 - Load a Google Font for a Page
@@ -110,5 +110,5 @@ Compare a page using a hosted font with one using only system fonts. Note the vi
 - External font services create network requests and should be considered for privacy and reliability.
 - Test the page when the custom font is unavailable.
 
-| [Previous: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) | [Next: All chapters](../) |
+| [Previous: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) | [Next: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) |
 | --- | ---: |
