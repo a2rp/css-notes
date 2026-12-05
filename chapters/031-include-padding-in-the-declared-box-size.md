@@ -1,4 +1,4 @@
-| [Previous: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) | [Next: All chapters](../) |
+| [Previous: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) | [Next: Set Element Width and Height](032-set-element-width-and-height.md) |
 | --- | ---: |
 
 # 031 - Include Padding in the Declared Box Size
@@ -110,5 +110,5 @@ Apply the universal box-sizing reset to a small page. Inspect a normal element a
 - A universal box-sizing reset makes layout calculations easier to predict.
 - Fixed heights can overflow when content grows.
 
-| [Previous: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) | [Next: All chapters](../) |
+| [Previous: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) | [Next: Set Element Width and Height](032-set-element-width-and-height.md) |
 | --- | ---: |
