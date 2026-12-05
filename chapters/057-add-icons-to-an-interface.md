@@ -1,4 +1,4 @@
-| [Previous: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) | [Next: All chapters](../) |
+| [Previous: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) | [Next: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) |
 | --- | ---: |
 
 # 057 - Add Icons to an Interface
@@ -120,5 +120,5 @@ Add a decorative pseudo-element marker to a link. Verify that its meaning is not
 - Give icon-only controls an accessible name.
 - Do not put essential meaning only in generated content.
 
-| [Previous: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) | [Next: All chapters](../) |
+| [Previous: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) | [Next: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) |
 | --- | ---: |
