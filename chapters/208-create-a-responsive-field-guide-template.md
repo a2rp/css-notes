@@ -1,4 +1,4 @@
-| [Previous: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) | [All chapters](./) |
+| [Previous: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) | [Next: Adapt Components with Container Queries](209-adapt-components-with-container-queries.md) |
 | --- | ---: |
 
 # 208 - Create a Responsive Field Guide Template
@@ -275,5 +275,5 @@ Create a second color theme using custom properties. Check text, links, borders,
 - Focus, zoom, reduced motion, and meaningful links support accessibility.
 - Responsive design is a combination of layout, media, and content choices.
 
-| [Previous: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) | [All chapters](./) |
+| [Previous: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) | [Next: Adapt Components with Container Queries](209-adapt-components-with-container-queries.md) |
 | --- | ---: |
