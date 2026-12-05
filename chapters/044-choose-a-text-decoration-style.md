@@ -1,4 +1,4 @@
-| [Previous: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) | [Next: All chapters](../) |
+| [Previous: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) | [Next: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) |
 | --- | ---: |
 
 # 044 - Choose a Text Decoration Style
@@ -99,5 +99,5 @@ Apply at least three decoration patterns to a page, then review them for purpose
 - Color and thickness can further refine the line.
 - Use decoration patterns consistently and keep text readable.
 
-| [Previous: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) | [Next: All chapters](../) |
+| [Previous: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) | [Next: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) |
 | --- | ---: |
