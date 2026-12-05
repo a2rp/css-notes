@@ -1,4 +1,4 @@
-| [Previous: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) | [Next: All chapters](../) |
+| [Previous: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) | [Next: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) |
 | --- | ---: |
 
 # 045 - Transform the Appearance of Text Case
@@ -101,5 +101,5 @@ Build a list containing names with varied capitalization conventions. Keep each 
 - CSS does not rewrite source text or repair proper names and acronyms.
 - Keep long passages in normal casing for easier reading.
 
-| [Previous: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) | [Next: All chapters](../) |
+| [Previous: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) | [Next: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) |
 | --- | ---: |
