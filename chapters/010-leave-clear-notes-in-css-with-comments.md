@@ -1,4 +1,4 @@
-| [Previous: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) | [Next: All chapters](../) |
+| [Previous: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) | [Next: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) |
 | --- | ---: |
 
 # 010 - Leave Clear Notes in CSS with Comments
@@ -139,5 +139,5 @@ Write one helpful intent comment and one redundant comment for the same rule. Re
 - The browser ignores comment text when applying styles.
 - CSS comments do not nest; remove obsolete commented-out code.
 
-| [Previous: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) | [Next: All chapters](../) |
+| [Previous: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) | [Next: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) |
 | --- | ---: |
