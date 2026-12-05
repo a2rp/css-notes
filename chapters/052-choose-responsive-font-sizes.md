@@ -1,4 +1,4 @@
-| [Previous: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) | [Next: All chapters](../) |
+| [Previous: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) | [Next: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) |
 | --- | ---: |
 
 # 052 - Choose Responsive Font Sizes
@@ -102,5 +102,5 @@ Review your page's smallest text. Increase any content that is difficult to read
 - `clamp()` can make a bounded fluid size.
 - Keep text usable under zoom and changed browser defaults.
 
-| [Previous: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) | [Next: All chapters](../) |
+| [Previous: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) | [Next: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) |
 | --- | ---: |
