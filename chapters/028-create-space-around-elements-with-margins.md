@@ -1,4 +1,4 @@
-| [Previous: Round Element Corners with CSS](027-round-element-corners-with-css.md) | [Next: All chapters](../) |
+| [Previous: Round Element Corners with CSS](027-round-element-corners-with-css.md) | [Next: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) |
 | --- | ---: |
 
 # 028 - Create Space Around Elements with Margins
@@ -129,5 +129,5 @@ Build a short article with inconsistent margins, then replace them with a small 
 - Negative and percentage margins are valid but should be used with care.
 - Adjacent vertical margins can collapse in normal block layout.
 
-| [Previous: Round Element Corners with CSS](027-round-element-corners-with-css.md) | [Next: All chapters](../) |
+| [Previous: Round Element Corners with CSS](027-round-element-corners-with-css.md) | [Next: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) |
 | --- | ---: |
