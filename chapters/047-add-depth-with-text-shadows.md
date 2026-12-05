@@ -1,4 +1,4 @@
-| [Previous: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) | [Next: All chapters](../) |
+| [Previous: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) | [Next: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) |
 | --- | ---: |
 
 # 047 - Add Depth with Text Shadows
@@ -110,5 +110,5 @@ Apply `text-shadow` to a heading and `box-shadow` to its container. Explain whic
 - `text-shadow: none` removes the effect.
 - Readable contrast matters more than decorative shadow.
 
-| [Previous: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) | [Next: All chapters](../) |
+| [Previous: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) | [Next: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) |
 | --- | ---: |
