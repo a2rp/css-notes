@@ -1,4 +1,4 @@
-| [Previous: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) | [Next: All chapters](../) |
+| [Previous: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) | [Next: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) |
 | --- | ---: |
 
 # 008 - Add a Style Directly to an Element
@@ -121,5 +121,5 @@ Make a page with one temporary inline demonstration and three class-based compon
 - Reusable styling belongs in a class rule in a stylesheet.
 - Inline styling can make changes and cascade behavior harder to follow.
 
-| [Previous: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) | [Next: All chapters](../) |
+| [Previous: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) | [Next: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) |
 | --- | ---: |
