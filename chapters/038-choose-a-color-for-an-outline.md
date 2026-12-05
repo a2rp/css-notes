@@ -1,4 +1,4 @@
-| [Previous: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) | [Next: All chapters](../) |
+| [Previous: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) | [Next: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) |
 | --- | ---: |
 
 # 038 - Choose a Color for an Outline
@@ -103,5 +103,5 @@ Show default, hover, and focused states for a button. Make focus visible through
 - An outline needs visible width and style as well as color.
 - Focus colors should be tested against both the component and surrounding surface.
 
-| [Previous: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) | [Next: All chapters](../) |
+| [Previous: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) | [Next: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) |
 | --- | ---: |
