@@ -1,4 +1,4 @@
-| [Previous: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) | [Next: All chapters](../) |
+| [Previous: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) | [Next: Align Text for Clear Reading](042-align-text-for-clear-reading.md) |
 | --- | ---: |
 
 # 041 - Style Text with CSS
@@ -123,5 +123,5 @@ Create a short right-to-left text sample and a left-to-right page layout. Mark t
 - Keep links distinguishable and text effects readable.
 - Use document direction for language flow, not as a layout hack.
 
-| [Previous: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) | [Next: All chapters](../) |
+| [Previous: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) | [Next: Align Text for Clear Reading](042-align-text-for-clear-reading.md) |
 | --- | ---: |
