@@ -1,4 +1,4 @@
-| [Previous: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) | [Next: All chapters](../) |
+| [Previous: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) | [Next: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) |
 | --- | ---: |
 
 # 036 - Draw Outlines Without Changing Box Size
@@ -105,5 +105,5 @@ Start with a page that removes outlines. Add an intentional `:focus-visible` sty
 - A visible outline style is needed for an outline to appear.
 - Keep clear focus indicators for keyboard users.
 
-| [Previous: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) | [Next: All chapters](../) |
+| [Previous: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) | [Next: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) |
 | --- | ---: |
