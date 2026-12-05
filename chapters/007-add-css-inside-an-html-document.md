@@ -1,4 +1,4 @@
-| [Previous: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) | [Next: All chapters](../) |
+| [Previous: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) | [Next: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) |
 | --- | ---: |
 
 # 007 - Add CSS Inside an HTML Document
@@ -134,5 +134,5 @@ Write a complete one-file page containing at least four CSS rules. Add comments 
 - Rules inside it use the same CSS syntax as rules in a `.css` file.
 - Internal CSS is handy for a small standalone example; shared site rules usually belong in an external file.
 
-| [Previous: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) | [Next: All chapters](../) |
+| [Previous: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) | [Next: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) |
 | --- | ---: |
