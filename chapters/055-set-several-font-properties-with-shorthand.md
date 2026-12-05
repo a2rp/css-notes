@@ -1,4 +1,4 @@
-| [Previous: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) | [Next: All chapters](../) |
+| [Previous: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) | [Next: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) |
 | --- | ---: |
 
 # 055 - Set Several Font Properties with Shorthand
@@ -101,5 +101,5 @@ Create a code block and explanatory prose. Use appropriate font shorthands, fall
 - Shorthand resets omitted related font properties.
 - Keep color and alignment separate from the font shorthand.
 
-| [Previous: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) | [Next: All chapters](../) |
+| [Previous: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) | [Next: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) |
 | --- | ---: |
