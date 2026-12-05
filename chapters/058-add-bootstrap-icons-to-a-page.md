@@ -1,4 +1,4 @@
-| [Previous: Add Icons to an Interface](057-add-icons-to-an-interface.md) | [Next: All chapters](../) |
+| [Previous: Add Icons to an Interface](057-add-icons-to-an-interface.md) | [Next: Use Google Material Symbols in CSS](059-use-google-material-symbols-in-css.md) |
 | --- | ---: |
 
 # 058 - Add Bootstrap Icons to a Page
@@ -133,5 +133,5 @@ Use an icon font for several repeated interface symbols and an SVG for a custom 
 - Icons inherit text color and can be sized with font properties.
 - Decorative icons should be hidden from assistive technology; icon-only controls need labels.
 
-| [Previous: Add Icons to an Interface](057-add-icons-to-an-interface.md) | [Next: All chapters](../) |
+| [Previous: Add Icons to an Interface](057-add-icons-to-an-interface.md) | [Next: Use Google Material Symbols in CSS](059-use-google-material-symbols-in-css.md) |
 | --- | ---: |
