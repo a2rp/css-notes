@@ -1,4 +1,4 @@
-| [Previous: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) | [All chapters](../) |
+| [Previous: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) | [All chapters](./) |
 | --- | ---: |
 
 # 123 - Compose a Complete Responsive Page Layout
@@ -316,5 +316,5 @@ Review the complete page at small and large sizes, keyboard-only, reduced motion
 - Cascade, inheritance, and specificity help keep styles predictable.
 - Accessibility and performance are part of the finished interface.
 
-| [Previous: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) | [All chapters](../) |
+| [Previous: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) | [All chapters](./) |
 | --- | ---: |
