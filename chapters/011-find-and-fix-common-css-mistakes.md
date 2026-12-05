@@ -1,4 +1,4 @@
-| [Previous: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) | [Next: All chapters](../) |
+| [Previous: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) | [Next: Choose Clear CSS Colors](012-choose-clear-css-colors.md) |
 | --- | ---: |
 
 # 011 - Find and Fix Common CSS Mistakes
@@ -149,5 +149,5 @@ Make a short example stylesheet with intentional mistakes and a separate answer 
 - Use developer tools to inspect matches and overridden declarations.
 - Change one thing at a time so the cause of a fix stays clear.
 
-| [Previous: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) | [Next: All chapters](../) |
+| [Previous: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) | [Next: Choose Clear CSS Colors](012-choose-clear-css-colors.md) |
 | --- | ---: |
