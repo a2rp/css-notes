@@ -1,4 +1,4 @@
-| [Previous: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) | [Next: All chapters](../) |
+| [Previous: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) | [Next: Use Common System Font Choices](049-use-common-system-font-choices.md) |
 | --- | ---: |
 
 # 048 - Choose Font Families for a Page
@@ -121,5 +121,5 @@ Create a page with too many font-family overrides. Refactor it to one base stack
 - End each stack with a generic family such as `serif`, `sans-serif`, or `monospace`.
 - Font family usually inherits, so set a base and override selectively.
 
-| [Previous: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) | [Next: All chapters](../) |
+| [Previous: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) | [Next: Use Common System Font Choices](049-use-common-system-font-choices.md) |
 | --- | ---: |
