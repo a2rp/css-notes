@@ -1,4 +1,4 @@
-| [Previous: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) | [Next: Add Icons to an Interface](057-add-icons-to-an-interface.md) |
 | --- | ---: |
 
 # 056 - Build a Typography-Focused Story Page
@@ -169,5 +169,5 @@ Review the page for semantic headings, readable link styling, visible focus, ade
 - Keep important words in HTML and use CSS for presentation.
 - Test the page with fallbacks, narrow widths, and enlarged text.
 
-| [Previous: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) | [Next: All chapters](../) |
+| [Previous: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) | [Next: Add Icons to an Interface](057-add-icons-to-an-interface.md) |
 | --- | ---: |
