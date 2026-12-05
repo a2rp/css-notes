@@ -1,4 +1,4 @@
-| [Previous: Build a Color Study Page](021-build-a-color-study-page.md) | [Next: All chapters](../) |
+| [Previous: Build a Color Study Page](021-build-a-color-study-page.md) | [Next: Set Border Widths with CSS](023-set-border-widths-with-css.md) |
 | --- | ---: |
 
 # 022 - Draw Clear Borders Around Elements
@@ -116,5 +116,5 @@ Create a labeled style board for at least six border styles. Explain which style
 - Border width and color can use ordinary CSS length and color values.
 - Borders contribute to the element box size unless sizing rules account for them.
 
-| [Previous: Build a Color Study Page](021-build-a-color-study-page.md) | [Next: All chapters](../) |
+| [Previous: Build a Color Study Page](021-build-a-color-study-page.md) | [Next: Set Border Widths with CSS](023-set-border-widths-with-css.md) |
 | --- | ---: |
