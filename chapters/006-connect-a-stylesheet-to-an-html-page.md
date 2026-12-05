@@ -1,4 +1,4 @@
-| [Previous: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) | [Next: All chapters](../) |
+| [Previous: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) | [Next: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) |
 | --- | ---: |
 
 # 006 - Connect a Stylesheet to an HTML Page
@@ -157,5 +157,5 @@ Build a short article page with semantic HTML in one file and all visual rules i
 - One external stylesheet can be shared by several pages.
 - Check spelling, path, selector, and file location when styles are missing.
 
-| [Previous: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) | [Next: All chapters](../) |
+| [Previous: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) | [Next: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) |
 | --- | ---: |
