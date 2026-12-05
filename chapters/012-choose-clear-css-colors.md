@@ -1,4 +1,4 @@
-| [Previous: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) | [Next: All chapters](../) |
+| [Previous: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) | [Next: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) |
 | --- | ---: |
 
 # 012 - Choose Clear CSS Colors
@@ -129,5 +129,5 @@ Build a page with all colors defined as custom properties. Change the palette in
 - Pick foreground and background colors that keep content readable.
 - Use a consistent palette and do not communicate meaning by color alone.
 
-| [Previous: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) | [Next: All chapters](../) |
+| [Previous: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) | [Next: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) |
 | --- | ---: |
