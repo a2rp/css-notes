@@ -1,4 +1,4 @@
-| [Previous: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) | [Next: All chapters](../) |
+| [Previous: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) |
 | --- | ---: |
 
 # 014 - Read and Build Hexadecimal Colors
@@ -118,5 +118,5 @@ Choose a hex value, label its red, green, and blue pairs, then create two varian
 - Three-digit shorthand repeats each digit, so `#abc` expands to `#aabbcc`.
 - Eight-digit hex adds alpha as a final pair.
 
-| [Previous: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) | [Next: All chapters](../) |
+| [Previous: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) |
 | --- | ---: |
