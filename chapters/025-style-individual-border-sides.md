@@ -1,4 +1,4 @@
-| [Previous: Set Border Colors with CSS](024-set-border-colors-with-css.md) | [Next: All chapters](../) |
+| [Previous: Set Border Colors with CSS](024-set-border-colors-with-css.md) | [Next: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) |
 | --- | ---: |
 
 # 025 - Style Individual Border Sides
@@ -117,5 +117,5 @@ Create a single sample box where each side has a different border style and widt
 - A later general border shorthand can overwrite earlier side settings.
 - Logical side properties adapt to writing direction.
 
-| [Previous: Set Border Colors with CSS](024-set-border-colors-with-css.md) | [Next: All chapters](../) |
+| [Previous: Set Border Colors with CSS](024-set-border-colors-with-css.md) | [Next: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) |
 | --- | ---: |
