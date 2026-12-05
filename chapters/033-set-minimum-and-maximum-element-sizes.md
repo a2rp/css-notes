@@ -1,4 +1,4 @@
-| [Previous: Set Element Width and Height](032-set-element-width-and-height.md) | [Next: All chapters](../) |
+| [Previous: Set Element Width and Height](032-set-element-width-and-height.md) | [Next: Understand the CSS Box Model](034-understand-the-css-box-model.md) |
 | --- | ---: |
 
 # 033 - Set Minimum and Maximum Element Sizes
@@ -121,5 +121,5 @@ Build four panels demonstrating min-width, max-width, min-height, and max-height
 - Height constraints need an intentional overflow strategy when content may exceed them.
 - Test constraints at the smallest and largest expected layouts.
 
-| [Previous: Set Element Width and Height](032-set-element-width-and-height.md) | [Next: All chapters](../) |
+| [Previous: Set Element Width and Height](032-set-element-width-and-height.md) | [Next: Understand the CSS Box Model](034-understand-the-css-box-model.md) |
 | --- | ---: |
