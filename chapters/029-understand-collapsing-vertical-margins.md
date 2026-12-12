@@ -119,3 +119,6 @@ Create a set of cards once in normal block flow and once in grid or flex layout.
 
 | [Previous: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) | [Next: Add Space Inside Elements with Padding](030-add-space-inside-elements-with-padding.md) |
 | --- | ---: |
+## References
+
+- [Mastering margin collapsing](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing)

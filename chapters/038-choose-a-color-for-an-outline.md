@@ -105,3 +105,6 @@ Show default, hover, and focused states for a button. Make focus visible through
 
 | [Previous: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) | [Next: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) |
 | --- | ---: |
+## References
+
+- [outline-color](https://developer.mozilla.org/en-US/docs/Web/CSS/outline-color)

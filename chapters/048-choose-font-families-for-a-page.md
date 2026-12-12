@@ -123,3 +123,6 @@ Create a page with too many font-family overrides. Refactor it to one base stack
 
 | [Previous: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) | [Next: Use Common System Font Choices](049-use-common-system-font-choices.md) |
 | --- | ---: |
+## References
+
+- [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)

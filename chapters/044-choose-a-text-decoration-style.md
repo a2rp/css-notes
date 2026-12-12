@@ -101,3 +101,6 @@ Apply at least three decoration patterns to a page, then review them for purpose
 
 | [Previous: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) | [Next: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) |
 | --- | ---: |
+## References
+
+- [text-decoration-style](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-style)

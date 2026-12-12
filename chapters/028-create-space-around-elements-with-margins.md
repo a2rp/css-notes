@@ -131,3 +131,6 @@ Build a short article with inconsistent margins, then replace them with a small 
 
 | [Previous: Round Element Corners with CSS](027-round-element-corners-with-css.md) | [Next: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) |
 | --- | ---: |
+## References
+
+- [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)

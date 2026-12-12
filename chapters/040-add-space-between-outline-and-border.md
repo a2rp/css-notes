@@ -97,3 +97,6 @@ Create an element with a border and outline. Measure its layout box, then vary o
 
 | [Previous: Combine Outline Settings with Shorthand](039-combine-outline-settings-with-shorthand.md) | [Next: Style Text with CSS](041-style-text-with-css.md) |
 | --- | ---: |
+## References
+
+- [outline-offset](https://developer.mozilla.org/en-US/docs/Web/CSS/outline-offset)

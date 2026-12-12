@@ -99,3 +99,6 @@ Use the same color and style with three widths. Measure the layout box before an
 
 | [Previous: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) | [Next: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) |
 | --- | ---: |
+## References
+
+- [outline-width](https://developer.mozilla.org/en-US/docs/Web/CSS/outline-width)

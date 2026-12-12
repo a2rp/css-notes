@@ -123,3 +123,6 @@ Choose separate stacks for headings, paragraphs, and code. Keep the number of fa
 
 | [Previous: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) | [Next: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) |
 | --- | ---: |
+## References
+
+- [System font keywords](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family#system-ui)

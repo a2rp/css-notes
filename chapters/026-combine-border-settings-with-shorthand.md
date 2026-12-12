@@ -132,3 +132,6 @@ Create a demo with several border declarations. Add comments identifying which s
 
 | [Previous: Style Individual Border Sides](025-style-individual-border-sides.md) | [Next: Round Element Corners with CSS](027-round-element-corners-with-css.md) |
 | --- | ---: |
+## References
+
+- [border shorthand](https://developer.mozilla.org/en-US/docs/Web/CSS/border)

@@ -164,3 +164,6 @@ Create a diagram or written explanation for one card that identifies its content
 
 | [Previous: Understand the CSS Box Model](034-understand-the-css-box-model.md) | [Next: Draw Outlines Without Changing Box Size](036-draw-outlines-without-changing-box-size.md) |
 | --- | ---: |
+## References
+
+- [Responsive design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)

@@ -112,3 +112,6 @@ Apply `text-shadow` to a heading and `box-shadow` to its container. Explain whic
 
 | [Previous: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) | [Next: Choose Font Families for a Page](048-choose-font-families-for-a-page.md) |
 | --- | ---: |
+## References
+
+- [text-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)

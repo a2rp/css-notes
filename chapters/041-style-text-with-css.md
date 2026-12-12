@@ -125,3 +125,6 @@ Create a short right-to-left text sample and a left-to-right page layout. Mark t
 
 | [Previous: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) | [Next: Align Text for Clear Reading](042-align-text-for-clear-reading.md) |
 | --- | ---: |
+## References
+
+- [CSS text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_text)

@@ -119,3 +119,6 @@ Build a fixed-width content-box panel with padding and a border. Calculate its r
 
 | [Previous: Understand Collapsing Vertical Margins](029-understand-collapsing-vertical-margins.md) | [Next: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) |
 | --- | ---: |
+## References
+
+- [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)

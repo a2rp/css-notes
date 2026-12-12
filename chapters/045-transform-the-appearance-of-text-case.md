@@ -103,3 +103,6 @@ Build a list containing names with varied capitalization conventions. Keep each 
 
 | [Previous: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) | [Next: Control Space Between Text Characters and Lines](046-control-space-between-text-characters-and-lines.md) |
 | --- | ---: |
+## References
+
+- [text-transform](https://developer.mozilla.org/en-US/docs/Web/CSS/text-transform)

@@ -107,3 +107,6 @@ Start with a page that removes outlines. Add an intentional `:focus-visible` sty
 
 | [Previous: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) | [Next: Set the Thickness of an Outline](037-set-the-thickness-of-an-outline.md) |
 | --- | ---: |
+## References
+
+- [outline](https://developer.mozilla.org/en-US/docs/Web/CSS/outline)

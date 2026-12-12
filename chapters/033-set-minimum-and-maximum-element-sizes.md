@@ -123,3 +123,6 @@ Build four panels demonstrating min-width, max-width, min-height, and max-height
 
 | [Previous: Set Element Width and Height](032-set-element-width-and-height.md) | [Next: Understand the CSS Box Model](034-understand-the-css-box-model.md) |
 | --- | ---: |
+## References
+
+- [min-width and max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width)

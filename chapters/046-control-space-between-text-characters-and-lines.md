@@ -121,3 +121,6 @@ Create a long unbroken string and a no-wrap label that overflow their container.
 
 | [Previous: Transform the Appearance of Text Case](045-transform-the-appearance-of-text-case.md) | [Next: Add Depth with Text Shadows](047-add-depth-with-text-shadows.md) |
 | --- | ---: |
+## References
+
+- [letter-spacing and line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)

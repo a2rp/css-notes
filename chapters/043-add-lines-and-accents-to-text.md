@@ -103,3 +103,6 @@ Build a short article with links in paragraphs and navigation. Ensure each link 
 
 | [Previous: Align Text for Clear Reading](042-align-text-for-clear-reading.md) | [Next: Choose a Text Decoration Style](044-choose-a-text-decoration-style.md) |
 | --- | ---: |
+## References
+
+- [text-decoration](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration)

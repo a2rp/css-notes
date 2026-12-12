@@ -118,3 +118,6 @@ Review a sample page's font declarations. Quote multiword names, remove unnecess
 
 | [Previous: Use Common System Font Choices](049-use-common-system-font-choices.md) | [Next: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) |
 | --- | ---: |
+## References
+
+- [Font family fallback list](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)

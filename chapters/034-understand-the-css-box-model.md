@@ -123,3 +123,6 @@ Build a compact article layout using a consistent padding scale inside component
 
 | [Previous: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) | [Next: Build a Responsive Collection of Cards](035-build-a-responsive-collection-of-cards.md) |
 | --- | ---: |
+## References
+
+- [Introduction to the CSS box model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Introduction_to_the_CSS_box_model)

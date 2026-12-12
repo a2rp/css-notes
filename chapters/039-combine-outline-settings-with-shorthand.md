@@ -112,3 +112,6 @@ Create a card with a border and a focusable action. Use the border for the card 
 
 | [Previous: Choose a Color for an Outline](038-choose-a-color-for-an-outline.md) | [Next: Add Space Between an Outline and Its Border](040-add-space-between-outline-and-border.md) |
 | --- | ---: |
+## References
+
+- [outline shorthand](https://developer.mozilla.org/en-US/docs/Web/CSS/outline)

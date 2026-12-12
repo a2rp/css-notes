@@ -135,3 +135,6 @@ Place an image inside a rounded card and clip the image to the card shape. Add a
 
 | [Previous: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) | [Next: Create Space Around Elements with Margins](028-create-space-around-elements-with-margins.md) |
 | --- | ---: |
+## References
+
+- [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius)

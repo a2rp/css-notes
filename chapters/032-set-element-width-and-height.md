@@ -122,3 +122,6 @@ Build two equal-width panels with padding and borders. Use different box-sizing 
 
 | [Previous: Include Padding in the Declared Box Size](031-include-padding-in-the-declared-box-size.md) | [Next: Set Minimum and Maximum Element Sizes](033-set-minimum-and-maximum-element-sizes.md) |
 | --- | ---: |
+## References
+
+- [CSS sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_sizing)

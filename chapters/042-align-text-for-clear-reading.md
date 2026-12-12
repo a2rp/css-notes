@@ -122,3 +122,6 @@ Create a page with one left-to-right paragraph and one right-to-left paragraph. 
 
 | [Previous: Style Text with CSS](041-style-text-with-css.md) | [Next: Add Lines and Accents to Text](043-add-lines-and-accents-to-text.md) |
 | --- | ---: |
+## References
+
+- [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align)
