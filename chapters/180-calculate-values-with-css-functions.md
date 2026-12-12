@@ -94,3 +94,6 @@ Use max() or clamp() to keep card spacing comfortable across several viewport wi
 
 | [Previous: Calculate Element Dimensions with Box Sizing](179-calculate-element-dimensions-with-box-sizing.md) | [Next: Respond to Device and Viewport Conditions](181-respond-to-device-and-viewport-conditions.md) |
 | --- | ---: |
+## References
+
+- [CSS math functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_values_and_units/CSS_value_functions)

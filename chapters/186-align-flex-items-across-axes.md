@@ -84,3 +84,6 @@ Align one toolbar action to the start while the remaining items stay centered. K
 
 | [Previous: Distribute Items Along the Flex Main Axis](185-distribute-items-along-flex-main-axis.md) | [Next: Control Flex Item Sizing and Order](187-control-flex-item-sizing-and-order.md) |
 | --- | ---: |
+## References
+
+- [align-items](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items)

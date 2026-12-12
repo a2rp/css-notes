@@ -93,3 +93,6 @@ Create a parent and child with the same custom property. Compare the rendered re
 
 | [Previous: Adapt Custom Properties at Breakpoints](177-adapt-custom-properties-at-breakpoints.md) | [Next: Calculate Element Dimensions with Box Sizing](179-calculate-element-dimensions-with-box-sizing.md) |
 | --- | ---: |
+## References
+
+- [@property](https://developer.mozilla.org/en-US/docs/Web/CSS/@property)

@@ -84,3 +84,6 @@ Build a list of navigation links that wraps cleanly without reordering links or 
 
 | [Previous: Control Flex Item Sizing and Order](187-control-flex-item-sizing-and-order.md) | [Next: Build Layouts with CSS Grid](189-build-layouts-with-css-grid.md) |
 | --- | ---: |
+## References
+
+- [Flexbox responsive design](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)

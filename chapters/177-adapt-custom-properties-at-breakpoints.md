@@ -105,3 +105,6 @@ Create light and dark surface tokens and switch them with prefers-color-scheme. 
 
 | [Previous: Update CSS Custom Properties with JavaScript](176-update-css-custom-properties-with-javascript.md) | [Next: Register Typed Custom Properties with @property](178-register-typed-custom-properties-with-property.md) |
 | --- | ---: |
+## References
+
+- [Custom properties and media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties)

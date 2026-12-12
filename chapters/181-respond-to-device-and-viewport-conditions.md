@@ -97,3 +97,6 @@ Use a print media query to hide navigation and ensure article text prints in a s
 
 | [Previous: Calculate Values with CSS Functions](180-calculate-values-with-css-functions.md) | [Next: Build Layout Variations with Media Queries](182-build-layout-variations-with-media-queries.md) |
 | --- | ---: |
+## References
+
+- [Media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries)

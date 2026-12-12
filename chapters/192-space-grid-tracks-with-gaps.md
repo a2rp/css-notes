@@ -78,3 +78,6 @@ Define three gap tokens and apply them to a compact list, card grid, and page se
 
 | [Previous: Create Flexible Grid Tracks](191-create-flexible-grid-tracks.md) | [Next: Align Grid Content Inside Containers](193-align-grid-content-inside-containers.md) |
 | --- | ---: |
+## References
+
+- [gap](https://developer.mozilla.org/en-US/docs/Web/CSS/gap)

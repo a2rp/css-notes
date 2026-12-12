@@ -88,3 +88,6 @@ Write one positive and one negated support query. Explain what declaration each 
 
 | [Previous: Build a Responsive Editorial Grid Project](199-build-a-responsive-editorial-grid-project.md) | [Next: Design for Fluid Screens and Layouts](201-design-for-fluid-screens-and-layouts.md) |
 | --- | ---: |
+## References
+
+- [@supports](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports)

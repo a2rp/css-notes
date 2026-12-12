@@ -156,3 +156,6 @@ Add a date, author line, card labels, and a distinct hover style. Keep contrast 
 
 | [Previous: Build a Twelve-column Grid](198-build-a-twelve-column-grid.md) | [Next: Provide Fallbacks with CSS Supports](200-provide-fallbacks-with-css-supports.md) |
 | --- | ---: |
+## References
+
+- [Responsive design with grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Realizing_common_layouts_using_grids)

@@ -91,3 +91,6 @@ Write a grid-template-areas declaration from a hand-drawn layout diagram and ver
 
 | [Previous: Place Items Across Grid Lines](194-place-items-across-grid-lines.md) | [Next: Align Individual Grid Items](196-align-individual-grid-items.md) |
 | --- | ---: |
+## References
+
+- [Grid template areas](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Grid_template_areas)

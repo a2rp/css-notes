@@ -82,3 +82,6 @@ Create desktop spans that become a single column at a content-driven breakpoint.
 
 | [Previous: Control Grid Placement and Order](197-control-grid-placement-and-order.md) | [Next: Build a Responsive Editorial Grid Project](199-build-a-responsive-editorial-grid-project.md) |
 | --- | ---: |
+## References
+
+- [CSS Grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout)

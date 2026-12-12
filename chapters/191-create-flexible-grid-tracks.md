@@ -80,3 +80,6 @@ Build two identical card grids, one with auto-fit and one with auto-fill. Compar
 
 | [Previous: Define CSS Grid Containers](190-define-css-grid-containers.md) | [Next: Space Grid Tracks with Gaps](192-space-grid-tracks-with-gaps.md) |
 | --- | ---: |
+## References
+
+- [grid-template-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns)

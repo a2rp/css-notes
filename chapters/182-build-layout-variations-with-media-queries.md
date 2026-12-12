@@ -85,3 +85,6 @@ Inspect a page at several widths, then remove any breakpoint that does not solve
 
 | [Previous: Respond to Device and Viewport Conditions](181-respond-to-device-and-viewport-conditions.md) | [Next: Arrange Content with Flexbox](183-arrange-content-with-flexbox.md) |
 | --- | ---: |
+## References
+
+- [@media](https://developer.mozilla.org/en-US/docs/Web/CSS/@media)

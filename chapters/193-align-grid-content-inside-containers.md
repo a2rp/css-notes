@@ -83,3 +83,6 @@ Build examples of item alignment, self alignment, and content alignment. Describ
 
 | [Previous: Space Grid Tracks with Gaps](192-space-grid-tracks-with-gaps.md) | [Next: Place Items Across Grid Lines](194-place-items-across-grid-lines.md) |
 | --- | ---: |
+## References
+
+- [Box alignment in grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment/Box_alignment_in_grid_layout)

@@ -76,3 +76,6 @@ Create a grid with one explicit placement and several auto-placed items. Verify 
 
 | [Previous: Build Layouts with CSS Grid](189-build-layouts-with-css-grid.md) | [Next: Create Flexible Grid Tracks](191-create-flexible-grid-tracks.md) |
 | --- | ---: |
+## References
+
+- [Grid layout: basic concepts](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout)

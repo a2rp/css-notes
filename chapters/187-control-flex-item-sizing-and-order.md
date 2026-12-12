@@ -90,3 +90,6 @@ Create a layout that visually rearranges an item, then verify that keyboard and 
 
 | [Previous: Align Flex Items Across Axes](186-align-flex-items-across-axes.md) | [Next: Adapt Flex Layouts Across Screen Sizes](188-adapt-flex-layouts-across-screen-sizes.md) |
 | --- | ---: |
+## References
+
+- [Flex item properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox#the_flex_items)

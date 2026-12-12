@@ -86,3 +86,6 @@ Show the same items with start, center, space-between, and space-evenly. Annotat
 
 | [Previous: Define Flex Containers and Axes](184-define-flex-containers-and-axes.md) | [Next: Align Flex Items Across Axes](186-align-flex-items-across-axes.md) |
 | --- | ---: |
+## References
+
+- [justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content)

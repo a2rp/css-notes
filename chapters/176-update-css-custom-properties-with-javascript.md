@@ -101,3 +101,6 @@ Add a reset button that removes the inline token and restores the stylesheet def
 
 | [Previous: Override Custom Properties by Scope](175-override-custom-properties-by-scope.md) | [Next: Adapt Custom Properties at Breakpoints](177-adapt-custom-properties-at-breakpoints.md) |
 | --- | ---: |
+## References
+
+- [CSSStyleDeclaration.setProperty()](https://developer.mozilla.org/en-US/docs/Web/API/CSSStyleDeclaration/setProperty)

@@ -77,3 +77,6 @@ Show start, center, end, and stretch for individual items. Keep the cell size co
 
 | [Previous: Name Grid Areas for Page Layouts](195-name-grid-areas-for-page-layouts.md) | [Next: Control Grid Placement and Order](197-control-grid-placement-and-order.md) |
 | --- | ---: |
+## References
+
+- [Aligning items in CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Box_alignment_in_grid_layout)

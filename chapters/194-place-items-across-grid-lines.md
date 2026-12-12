@@ -89,3 +89,6 @@ Create a weekly schedule grid and make one event span multiple time tracks.
 
 | [Previous: Align Grid Content Inside Containers](193-align-grid-content-inside-containers.md) | [Next: Name Grid Areas for Page Layouts](195-name-grid-areas-for-page-layouts.md) |
 | --- | ---: |
+## References
+
+- [Grid line-based placement](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Grid_layout_using_line-based_placement)

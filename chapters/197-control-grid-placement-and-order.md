@@ -78,3 +78,6 @@ Use dense placement in a non-sequential decorative gallery, then compare with a 
 
 | [Previous: Align Individual Grid Items](196-align-individual-grid-items.md) | [Next: Build a Twelve-column Grid](198-build-a-twelve-column-grid.md) |
 | --- | ---: |
+## References
+
+- [Grid auto-placement](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Auto-placement_in_grid_layout)

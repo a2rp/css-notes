@@ -74,3 +74,6 @@ Show a list suited to Flexbox and a dashboard suited to Grid. Explain what relat
 
 | [Previous: Adapt Flex Layouts Across Screen Sizes](188-adapt-flex-layouts-across-screen-sizes.md) | [Next: Define CSS Grid Containers](190-define-css-grid-containers.md) |
 | --- | ---: |
+## References
+
+- [CSS Grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout)

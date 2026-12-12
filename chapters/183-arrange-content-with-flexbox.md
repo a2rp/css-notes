@@ -73,3 +73,6 @@ Build a layout once with Flexbox and once with Grid. Explain which model better 
 
 | [Previous: Build Layout Variations with Media Queries](182-build-layout-variations-with-media-queries.md) | [Next: Define Flex Containers and Axes](184-define-flex-containers-and-axes.md) |
 | --- | ---: |
+## References
+
+- [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)

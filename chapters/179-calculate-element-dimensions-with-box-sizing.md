@@ -94,3 +94,6 @@ Create a visual comparison of content, padding, border, and margin for content-b
 
 | [Previous: Register Typed Custom Properties with @property](178-register-typed-custom-properties-with-property.md) | [Next: Calculate Values with CSS Functions](180-calculate-values-with-css-functions.md) |
 | --- | ---: |
+## References
+
+- [box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)

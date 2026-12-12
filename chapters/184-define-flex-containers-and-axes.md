@@ -94,3 +94,6 @@ Create four examples for row, column, row-wrap, and column-wrap. Label their mai
 
 | [Previous: Arrange Content with Flexbox](183-arrange-content-with-flexbox.md) | [Next: Distribute Items Along the Flex Main Axis](185-distribute-items-along-flex-main-axis.md) |
 | --- | ---: |
+## References
+
+- [Basic concepts of flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox)
