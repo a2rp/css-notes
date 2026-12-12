@@ -139,3 +139,6 @@ Build three nested cards and demonstrate how `em`, `rem`, percentage, and viewpo
 
 | [Previous: Size with Fixed CSS Units](113-size-with-fixed-css-units.md) | [Next: Control How CSS Values Are Inherited](115-control-how-css-values-are-inherited.md) |
 | --- | ---: |
+## References
+
+- [Relative length units](https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units)

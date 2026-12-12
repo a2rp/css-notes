@@ -173,3 +173,6 @@ Show four short lists using decimal, decimal-leading-zero, lower-alpha, and uppe
 
 | [Previous: Build a Complete Inquiry Form](109-build-a-complete-inquiry-form.md) | [Next: Number Nested Sections with CSS Counters](111-number-nested-sections-with-css-counters.md) |
 | --- | ---: |
+## References
+
+- [CSS counters](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_counter_styles/Using_CSS_counters)

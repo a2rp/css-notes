@@ -126,3 +126,6 @@ Use `:where()` to create broad defaults for headings and lists. Add component ru
 
 | [Previous: Understand CSS Specificity](116-understand-css-specificity.md) | [Next: Use Important Declarations Carefully](118-use-important-declarations-carefully.md) |
 | --- | ---: |
+## References
+
+- [Specificity algorithm](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)

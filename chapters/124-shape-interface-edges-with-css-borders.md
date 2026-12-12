@@ -138,3 +138,6 @@ Create focus styles for links, buttons, and form fields. Keep the outline visibl
 
 | [Previous: Compose a Complete Responsive Page Layout](123-compose-a-complete-responsive-page-layout.md) | [Next: Decorate Frames with Border Images](125-decorate-frames-with-border-images.md) |
 | --- | ---: |
+## References
+
+- [CSS borders](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_borders_and_box_decorations)

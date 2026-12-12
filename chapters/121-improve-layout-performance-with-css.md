@@ -113,3 +113,6 @@ Measure one real interaction, test two possible changes separately, and write do
 
 | [Previous: Keep CSS Rendering Efficient](120-keep-css-rendering-efficient.md) | [Next: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) |
 | --- | ---: |
+## References
+
+- [Rendering performance](https://web.dev/articles/animations-and-performance)

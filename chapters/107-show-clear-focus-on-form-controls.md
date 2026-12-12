@@ -110,3 +110,6 @@ Build a form with at least six interactive controls. Navigate through them by ke
 
 | [Previous: Style Text Fields and Input Types](106-style-text-fields-and-input-types.md) | [Next: Style Form Elements Consistently](108-style-form-elements-consistently.md) |
 | --- | ---: |
+## References
+
+- [:focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible)

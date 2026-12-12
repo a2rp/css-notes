@@ -318,3 +318,6 @@ Review the complete page at small and large sizes, keyboard-only, reduced motion
 
 | [Previous: Build Accessible CSS Interfaces](122-build-accessible-css-interfaces.md) | [All chapters](./) |
 | --- | ---: |
+## References
+
+- [CSS layout cookbook](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook)

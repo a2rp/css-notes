@@ -117,3 +117,6 @@ Compare a sprite sheet with individual SVG icons for the same toolbar. Describe 
 
 | [Previous: Build a Responsive Image Gallery](101-build-a-responsive-image-gallery.md) | [Next: Match Elements with Attribute Selectors](103-match-elements-with-attribute-selectors.md) |
 | --- | ---: |
+## References
+
+- [background-position](https://developer.mozilla.org/en-US/docs/Web/CSS/background-position)

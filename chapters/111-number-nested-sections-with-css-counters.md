@@ -158,3 +158,6 @@ Show the same outline with simple per-level numbers and full hierarchical number
 
 | [Previous: Number Sections with CSS Counters](110-number-sections-with-css-counters.md) | [Next: Choose CSS Units for Layouts](112-choose-css-units-for-layouts.md) |
 | --- | ---: |
+## References
+
+- [counter-reset](https://developer.mozilla.org/en-US/docs/Web/CSS/counter-reset)

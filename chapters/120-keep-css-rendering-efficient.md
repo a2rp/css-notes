@@ -105,3 +105,6 @@ Identify one slow interaction, form a hypothesis, change one CSS cause, and meas
 
 | [Previous: Calculate Layouts with CSS Math Functions](119-calculate-layouts-with-css-math-functions.md) | [Next: Improve Layout Performance with CSS](121-improve-layout-performance-with-css.md) |
 | --- | ---: |
+## References
+
+- [CSS performance](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/CSS)

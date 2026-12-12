@@ -113,3 +113,6 @@ Prepare a small source image for nine-slice use. Explain where the slice lines s
 
 | [Previous: Shape Interface Edges with CSS Borders](124-shape-interface-edges-with-css-borders.md) | [Next: Layer Images and Colors in CSS Backgrounds](126-layer-images-and-colors-in-css-backgrounds.md) |
 | --- | ---: |
+## References
+
+- [border-image](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image)

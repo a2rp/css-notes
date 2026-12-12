@@ -127,3 +127,6 @@ Create a form with both required and optional fields. Add readable text explaini
 
 | [Previous: Match Attribute Values with CSS](104-match-attribute-values-with-css.md) | [Next: Style Text Fields and Input Types](106-style-text-fields-and-input-types.md) |
 | --- | ---: |
+## References
+
+- [Styling web forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Styling_web_forms)

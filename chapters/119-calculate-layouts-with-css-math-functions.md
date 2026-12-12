@@ -124,3 +124,6 @@ Create three heading sizes with `clamp()`. Give each a sensible minimum and maxi
 
 | [Previous: Use Important Declarations Carefully](118-use-important-declarations-carefully.md) | [Next: Keep CSS Rendering Efficient](120-keep-css-rendering-efficient.md) |
 | --- | ---: |
+## References
+
+- [CSS math functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_values_and_units#functions)

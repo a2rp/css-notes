@@ -132,3 +132,6 @@ Style help, invalid, and success messages so each is understandable without rely
 
 | [Previous: Improve Layout Performance with CSS](121-improve-layout-performance-with-css.md) | [Next: Compose a Complete Responsive Page Layout](123-compose-a-complete-responsive-page-layout.md) |
 | --- | ---: |
+## References
+
+- [Accessibility and CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript)

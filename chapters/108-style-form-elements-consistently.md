@@ -145,3 +145,6 @@ Show enabled, disabled, focused, checked, and invalid control states. Use labels
 
 | [Previous: Show Clear Focus on Form Controls](107-show-clear-focus-on-form-controls.md) | [Next: Build a Complete Inquiry Form](109-build-a-complete-inquiry-form.md) |
 | --- | ---: |
+## References
+
+- [Styling forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Styling_web_forms)

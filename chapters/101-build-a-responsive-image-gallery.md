@@ -128,3 +128,6 @@ Make each gallery item a link to a detail page. Keep the image and caption under
 
 | [Previous: Style a Dropdown Panel and Items](100-style-a-dropdown-panel-and-items.md) | [Next: Build an Image Sprite Control](102-build-an-image-sprite-control.md) |
 | --- | ---: |
+## References
+
+- [CSS images](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images)

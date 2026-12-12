@@ -118,3 +118,6 @@ Create three conflicting declarations. Use developer tools to identify the winni
 
 | [Previous: Control How CSS Values Are Inherited](115-control-how-css-values-are-inherited.md) | [Next: Compare CSS Specificity Rules](117-compare-css-specificity-rules.md) |
 | --- | ---: |
+## References
+
+- [Specificity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)

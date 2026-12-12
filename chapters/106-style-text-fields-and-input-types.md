@@ -125,3 +125,6 @@ Write a grouped control rule for text-like inputs and separate rules for choice 
 
 | [Previous: Style Forms as Clear Interface Groups](105-style-forms-as-clear-interface-groups.md) | [Next: Show Clear Focus on Form Controls](107-show-clear-focus-on-form-controls.md) |
 | --- | ---: |
+## References
+
+- [Input element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)

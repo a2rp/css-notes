@@ -132,3 +132,6 @@ Review a page stylesheet. Replace arbitrary fixed dimensions with units chosen b
 
 | [Previous: Number Nested Sections with CSS Counters](111-number-nested-sections-with-css-counters.md) | [Next: Size with Fixed CSS Units](113-size-with-fixed-css-units.md) |
 | --- | ---: |
+## References
+
+- [CSS values and units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units)

@@ -118,3 +118,6 @@ Create several data attribute values that are similar. Compare exact, prefix, su
 
 | [Previous: Match Elements with Attribute Selectors](103-match-elements-with-attribute-selectors.md) | [Next: Style Forms as Clear Interface Groups](105-style-forms-as-clear-interface-groups.md) |
 | --- | ---: |
+## References
+
+- [Attribute selector value matching](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)

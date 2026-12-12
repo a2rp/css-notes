@@ -109,3 +109,6 @@ Create two layers with conflicting normal and important declarations. Predict an
 
 | [Previous: Compare CSS Specificity Rules](117-compare-css-specificity-rules.md) | [Next: Calculate Layouts with CSS Math Functions](119-calculate-layouts-with-css-math-functions.md) |
 | --- | ---: |
+## References
+
+- [Cascade and !important](https://developer.mozilla.org/en-US/docs/Web/CSS/important)

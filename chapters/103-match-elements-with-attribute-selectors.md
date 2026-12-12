@@ -119,3 +119,6 @@ Create short content in two language variants. Use the language attribute select
 
 | [Previous: Build an Image Sprite Control](102-build-an-image-sprite-control.md) | [Next: Match Attribute Values with CSS](104-match-attribute-values-with-css.md) |
 | --- | ---: |
+## References
+
+- [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)

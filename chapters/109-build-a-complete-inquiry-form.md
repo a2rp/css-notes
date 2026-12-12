@@ -209,3 +209,6 @@ Test the complete form at a narrow phone width and at increased browser zoom. Ad
 
 | [Previous: Style Form Elements Consistently](108-style-form-elements-consistently.md) | [Next: Number Sections with CSS Counters](110-number-sections-with-css-counters.md) |
 | --- | ---: |
+## References
+
+- [HTML forms guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)

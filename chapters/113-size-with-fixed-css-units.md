@@ -138,3 +138,6 @@ Test a small interface at normal zoom and 200% zoom. Replace fixed text and cont
 
 | [Previous: Choose CSS Units for Layouts](112-choose-css-units-for-layouts.md) | [Next: Size with Relative CSS Units](114-size-with-relative-css-units.md) |
 | --- | ---: |
+## References
+
+- [Absolute length units](https://developer.mozilla.org/en-US/docs/Web/CSS/length#absolute_length_units)

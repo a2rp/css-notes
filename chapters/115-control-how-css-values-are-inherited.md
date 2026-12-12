@@ -146,3 +146,6 @@ Apply a broad reset to a demo component, then restore its necessary semantics in
 
 | [Previous: Size with Relative CSS Units](114-size-with-relative-css-units.md) | [Next: Understand CSS Specificity](116-understand-css-specificity.md) |
 | --- | ---: |
+## References
+
+- [Inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance)
