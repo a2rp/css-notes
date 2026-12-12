@@ -150,3 +150,6 @@ Create a three-column float layout with a clearfix. Then modernize only the floa
 
 | [Previous: Stop Floats from Affecting Following Content](081-stop-floats-from-affecting-following-content.md) | [Next: Place Elements Side by Side with Inline-Block](083-place-elements-side-by-side-with-inline-block.md) |
 | --- | ---: |
+## References
+
+- [CSS layout](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout)

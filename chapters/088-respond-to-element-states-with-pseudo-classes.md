@@ -131,3 +131,6 @@ Create a contents list that links to sections in the same page. Style the curren
 
 | [Previous: Select Related Elements with Combinators](087-select-related-elements-with-combinators.md) | [Next: Style Interactive States with Pseudo-Classes](089-style-interactive-states-with-pseudo-classes.md) |
 | --- | ---: |
+## References
+
+- [Pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)

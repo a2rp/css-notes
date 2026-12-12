@@ -103,3 +103,6 @@ Build a component using a clearfix pseudo-element, then replace it with `flow-ro
 
 | [Previous: Wrap Text Around Elements with Float](080-wrap-text-around-elements-with-float.md) | [Next: Create Classic Float-Based Layouts](082-create-classic-float-based-layouts.md) |
 | --- | ---: |
+## References
+
+- [clear](https://developer.mozilla.org/en-US/docs/Web/CSS/clear)

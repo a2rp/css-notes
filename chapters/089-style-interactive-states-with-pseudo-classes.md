@@ -125,3 +125,6 @@ Create a set of radio or checkbox choices. Use `:checked` to highlight the selec
 
 | [Previous: Respond to Element States with Pseudo-Classes](088-respond-to-element-states-with-pseudo-classes.md) | [Next: Select Elements by Their Structure](090-select-elements-by-their-structure.md) |
 | --- | ---: |
+## References
+
+- [Pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)

@@ -124,3 +124,6 @@ Build four boxes demonstrating visible, hidden, auto, and clip behavior. Label e
 
 | [Previous: Control Which Layer Appears on Top](077-control-which-layer-appears-on-top.md) | [Next: Control Horizontal and Vertical Overflow](079-control-horizontal-and-vertical-overflow.md) |
 | --- | ---: |
+## References
+
+- [overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)

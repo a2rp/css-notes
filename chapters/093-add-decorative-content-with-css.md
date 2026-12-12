@@ -119,3 +119,6 @@ Create a documentation page with headings that receive a short accent line from 
 
 | [Previous: Style First Lines and Letters in Text](092-style-first-lines-and-letters-in-text.md) | [Next: Adjust Image Transparency and Overlays](094-adjust-image-transparency-and-overlays.md) |
 | --- | ---: |
+## References
+
+- [Generated content](https://developer.mozilla.org/en-US/docs/Web/CSS/content)

@@ -150,3 +150,6 @@ Create a dropdown inside a card and test it with overflow clipping on the card. 
 
 | [Previous: Build a Layered Dropdown Menu](099-build-a-layered-dropdown-menu.md) | [Next: Build a Responsive Image Gallery](101-build-a-responsive-image-gallery.md) |
 | --- | ---: |
+## References
+
+- [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)

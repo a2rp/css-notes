@@ -124,3 +124,6 @@ Create a paragraph with several inline icons beside text. Compare `vertical-alig
 
 | [Previous: Center Elements Horizontally](085-center-elements-horizontally.md) | [Next: All chapters](../) |
 | --- | ---: |
+## References
+
+- [CSS box alignment](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment)

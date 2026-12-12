@@ -182,3 +182,6 @@ Test the gallery with a keyboard and a touch-sized viewport. Record whether the 
 
 | [Previous: Adjust Image Transparency and Overlays](094-adjust-image-transparency-and-overlays.md) | [Next: Build a Horizontal Navigation Bar](096-build-a-horizontal-navigation-bar.md) |
 | --- | ---: |
+## References
+
+- [:hover pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)

@@ -127,3 +127,6 @@ Create two versions of a label. Move one with relative offsets and the other wit
 
 | [Previous: Keep Navigation Visible While Scrolling](075-keep-navigation-visible-while-scrolling.md) | [Next: Control Which Layer Appears on Top](077-control-which-layer-appears-on-top.md) |
 | --- | ---: |
+## References
+
+- [top, right, bottom, left](https://developer.mozilla.org/en-US/docs/Web/CSS/inset)

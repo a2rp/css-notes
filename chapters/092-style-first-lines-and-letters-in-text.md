@@ -111,3 +111,6 @@ Create a paragraph with first-line styling and compare the selected line at thre
 
 | [Previous: Style Parts of Elements with Pseudo-Elements](091-style-parts-of-elements-with-pseudo-elements.md) | [Next: Add Decorative Content with CSS](093-add-decorative-content-with-css.md) |
 | --- | ---: |
+## References
+
+- [::first-line](https://developer.mozilla.org/en-US/docs/Web/CSS/::first-line)

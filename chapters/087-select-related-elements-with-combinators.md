@@ -111,3 +111,6 @@ Create a short page and write four combinator selectors for it. Add comments tha
 
 | [Previous: Align Elements Vertically](086-align-elements-vertically.md) | [Next: Respond to Element States with Pseudo-Classes](088-respond-to-element-states-with-pseudo-classes.md) |
 | --- | ---: |
+## References
+
+- [CSS combinators](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors/Selectors_and_combinators)

@@ -123,3 +123,6 @@ Build a page with a nested scroll panel. Decide whether scroll chaining should c
 
 | [Previous: Handle Content That Overflows a Box](078-handle-content-that-overflows-a-box.md) | [Next: Wrap Text Around Elements with Float](080-wrap-text-around-elements-with-float.md) |
 | --- | ---: |
+## References
+
+- [overflow-x and overflow-y](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)

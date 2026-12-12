@@ -118,3 +118,6 @@ Build two overlapping sections where a child has a large `z-index` but remains b
 
 | [Previous: Adjust Element Position with Offsets](076-adjust-element-position-with-offsets.md) | [Next: Handle Content That Overflows a Box](078-handle-content-that-overflows-a-box.md) |
 | --- | ---: |
+## References
+
+- [z-index](https://developer.mozilla.org/en-US/docs/Web/CSS/z-index)

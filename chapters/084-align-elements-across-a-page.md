@@ -134,3 +134,6 @@ Build a page showing text alignment, auto-margin centering, flex alignment, grid
 
 | [Previous: Place Elements Side by Side with Inline-Block](083-place-elements-side-by-side-with-inline-block.md) | [Next: Center Elements Horizontally](085-center-elements-horizontally.md) |
 | --- | ---: |
+## References
+
+- [CSS box alignment](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment)

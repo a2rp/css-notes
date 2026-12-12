@@ -138,3 +138,6 @@ Build a dropdown, then test opening it, focusing each link, and closing it using
 
 | [Previous: Arrange Navigation Links in a Row](098-arrange-navigation-links-in-a-row.md) | [Next: Style a Dropdown Panel and Items](100-style-a-dropdown-panel-and-items.md) |
 | --- | ---: |
+## References
+
+- [CSS positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/position)

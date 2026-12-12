@@ -130,3 +130,6 @@ Check a navigation bar at keyboard focus, pointer hover, current page, and narro
 
 | [Previous: Build a Hover-Reveal Feature Card](095-build-a-hover-reveal-feature-card.md) | [Next: Style a Vertical Navigation List](097-style-a-vertical-navigation-list.md) |
 | --- | ---: |
+## References
+
+- [Navigation and list styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Navigation)

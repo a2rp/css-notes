@@ -118,3 +118,6 @@ Create a transparent image layer with a positioned badge. Inspect its stacking c
 
 | [Previous: Add Decorative Content with CSS](093-add-decorative-content-with-css.md) | [Next: Build a Hover-Reveal Feature Card](095-build-a-hover-reveal-feature-card.md) |
 | --- | ---: |
+## References
+
+- [opacity](https://developer.mozilla.org/en-US/docs/Web/CSS/opacity)

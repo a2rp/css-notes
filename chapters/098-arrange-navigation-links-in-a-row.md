@@ -132,3 +132,6 @@ Create a horizontal menu with long labels. Test whether it wraps without overflo
 
 | [Previous: Style a Vertical Navigation List](097-style-a-vertical-navigation-list.md) | [Next: Build a Layered Dropdown Menu](099-build-a-layered-dropdown-menu.md) |
 | --- | ---: |
+## References
+
+- [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)

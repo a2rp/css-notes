@@ -114,3 +114,6 @@ Build a form field with a visible label and a placeholder hint. Style the placeh
 
 | [Previous: Select Elements by Their Structure](090-select-elements-by-their-structure.md) | [Next: Style First Lines and Letters in Text](092-style-first-lines-and-letters-in-text.md) |
 | --- | ---: |
+## References
+
+- [Pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements)

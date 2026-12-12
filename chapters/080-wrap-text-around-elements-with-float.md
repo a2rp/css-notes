@@ -110,3 +110,6 @@ Create a text-wrapped illustration and a three-card row. Use float for the wrapp
 
 | [Previous: Control Horizontal and Vertical Overflow](079-control-horizontal-and-vertical-overflow.md) | [Next: Stop Floats from Affecting Following Content](081-stop-floats-from-affecting-following-content.md) |
 | --- | ---: |
+## References
+
+- [float](https://developer.mozilla.org/en-US/docs/Web/CSS/float)

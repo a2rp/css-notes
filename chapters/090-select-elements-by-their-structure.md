@@ -119,3 +119,6 @@ Create a card list with one featured item. Style alternating cards structurally 
 
 | [Previous: Style Interactive States with Pseudo-Classes](089-style-interactive-states-with-pseudo-classes.md) | [Next: Style Parts of Elements with Pseudo-Elements](091-style-parts-of-elements-with-pseudo-elements.md) |
 | --- | ---: |
+## References
+
+- [Structural pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes#tree-structural_pseudo-classes)

@@ -129,3 +129,6 @@ Create a page with a vertical side menu and main content. At narrow widths, plac
 
 | [Previous: Build a Horizontal Navigation Bar](096-build-a-horizontal-navigation-bar.md) | [Next: Arrange Navigation Links in a Row](098-arrange-navigation-links-in-a-row.md) |
 | --- | ---: |
+## References
+
+- [Navigation and list styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Navigation)

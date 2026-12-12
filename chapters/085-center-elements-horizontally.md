@@ -121,3 +121,6 @@ Create a grid of cards with fixed maximum track sizes. Center the grid as a grou
 
 | [Previous: Align Elements Across a Page](084-align-elements-across-a-page.md) | [Next: Align Elements Vertically](086-align-elements-vertically.md) |
 | --- | ---: |
+## References
+
+- [CSS centering](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Center_an_element)

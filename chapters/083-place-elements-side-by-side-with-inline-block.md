@@ -128,3 +128,6 @@ Build a chip list with inline-block and a second version with flexbox. Compare s
 
 | [Previous: Create Classic Float-Based Layouts](082-create-classic-float-based-layouts.md) | [Next: Align Elements Across a Page](084-align-elements-across-a-page.md) |
 | --- | ---: |
+## References
+
+- [inline-block](https://developer.mozilla.org/en-US/docs/Web/CSS/display#inline-block)
