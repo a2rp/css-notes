@@ -148,3 +148,6 @@ Build a button styled by a base element rule, a class rule, and a later equal-sp
 
 | [Previous: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) | [Next: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) |
 | --- | ---: |
+## References
+
+- [CSS cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)

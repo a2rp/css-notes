@@ -117,3 +117,6 @@ Pick a color from a design mockup or your own palette. Create several nearby HSL
 
 | [Previous: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) | [Next: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) |
 | --- | ---: |
+## References
+
+- [HSL colors](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl)

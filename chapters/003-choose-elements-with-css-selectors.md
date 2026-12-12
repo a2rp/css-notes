@@ -193,3 +193,6 @@ Create five HTML elements and four CSS selectors. Add a comment beside each sele
 
 | [Previous: Read CSS Rules with Clear Syntax](002-read-css-rules-with-clear-syntax.md) | [Next: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) |
 | --- | ---: |
+## References
+
+- [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)

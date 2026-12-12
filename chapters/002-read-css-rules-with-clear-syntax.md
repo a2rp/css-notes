@@ -301,3 +301,6 @@ Write a rule with three declarations, one with an invalid value. Predict which s
 
 | [Previous: CSS Gives Web Pages Their Style](001-css-gives-web-pages-their-style.md) | [Next: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) |
 | --- | ---: |
+## References
+
+- [CSS syntax](https://developer.mozilla.org/en-US/docs/Web/CSS/Syntax)

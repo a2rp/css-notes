@@ -144,3 +144,6 @@ Use a small image tile with `space` or `round`. Resize the component and documen
 
 | [Previous: Place Images Behind CSS Content](017-place-images-behind-css-content.md) | [Next: Control Background Scrolling](019-control-background-scrolling.md) |
 | --- | ---: |
+## References
+
+- [background-repeat](https://developer.mozilla.org/en-US/docs/Web/CSS/background-repeat)

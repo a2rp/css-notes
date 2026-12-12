@@ -123,3 +123,6 @@ Create a background where attachment, position, and size are all specified. Chan
 
 | [Previous: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) | [Next: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) |
 | --- | ---: |
+## References
+
+- [background-attachment](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment)

@@ -116,3 +116,6 @@ Create a card grid with borders that remain subtle at all sizes. Check for overf
 
 | [Previous: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) | [Next: Set Border Colors with CSS](024-set-border-colors-with-css.md) |
 | --- | ---: |
+## References
+
+- [border-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-width)

@@ -134,3 +134,6 @@ Place a heading over a photo and test a solid overlay, gradient overlay, and no 
 
 | [Previous: Set CSS Background Colors and Layers](016-set-css-background-colors-and-layers.md) | [Next: Control How CSS Background Images Repeat](018-control-how-css-background-images-repeat.md) |
 | --- | ---: |
+## References
+
+- [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image)

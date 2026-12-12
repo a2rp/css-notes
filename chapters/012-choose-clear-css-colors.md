@@ -131,3 +131,6 @@ Build a page with all colors defined as custom properties. Change the palette in
 
 | [Previous: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) | [Next: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) |
 | --- | ---: |
+## References
+
+- [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)

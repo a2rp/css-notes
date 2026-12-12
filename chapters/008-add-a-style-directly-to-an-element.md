@@ -123,3 +123,6 @@ Make a page with one temporary inline demonstration and three class-based compon
 
 | [Previous: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) | [Next: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) |
 | --- | ---: |
+## References
+
+- [HTML style global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/style)

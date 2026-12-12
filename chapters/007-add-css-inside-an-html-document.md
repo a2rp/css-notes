@@ -136,3 +136,6 @@ Write a complete one-file page containing at least four CSS rules. Add comments 
 
 | [Previous: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) | [Next: Add a Style Directly to an Element](008-add-a-style-directly-to-an-element.md) |
 | --- | ---: |
+## References
+
+- [HTML style element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style)

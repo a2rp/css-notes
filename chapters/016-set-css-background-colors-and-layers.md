@@ -127,3 +127,6 @@ Place opaque and translucent panels over light, dark, and photographic surfaces.
 
 | [Previous: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) | [Next: Place Images Behind CSS Content](017-place-images-behind-css-content.md) |
 | --- | ---: |
+## References
+
+- [background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color)

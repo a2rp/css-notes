@@ -122,3 +122,6 @@ Place the same border on light and dark surfaces. Adjust its color or opacity so
 
 | [Previous: Set Border Widths with CSS](023-set-border-widths-with-css.md) | [Next: Style Individual Border Sides](025-style-individual-border-sides.md) |
 | --- | ---: |
+## References
+
+- [border-color](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color)

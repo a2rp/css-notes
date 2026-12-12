@@ -159,3 +159,6 @@ Build a short article page with semantic HTML in one file and all visual rules i
 
 | [Previous: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) | [Next: Add CSS Inside an HTML Document](007-add-css-inside-an-html-document.md) |
 | --- | ---: |
+## References
+
+- [External stylesheets](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started#adding_css_to_our_document)

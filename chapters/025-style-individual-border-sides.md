@@ -119,3 +119,6 @@ Create a single sample box where each side has a different border style and widt
 
 | [Previous: Set Border Colors with CSS](024-set-border-colors-with-css.md) | [Next: Combine Border Settings with Shorthand](026-combine-border-settings-with-shorthand.md) |
 | --- | ---: |
+## References
+
+- [border-side properties](https://developer.mozilla.org/en-US/docs/Web/CSS/border)

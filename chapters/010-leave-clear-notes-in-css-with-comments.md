@@ -141,3 +141,6 @@ Write one helpful intent comment and one redundant comment for the same rule. Re
 
 | [Previous: Understand Which CSS Rule Takes Effect](009-understand-which-css-rule-takes-effect.md) | [Next: Find and Fix Common CSS Mistakes](011-find-and-fix-common-css-mistakes.md) |
 | --- | ---: |
+## References
+
+- [CSS comments](https://developer.mozilla.org/en-US/docs/Web/CSS/Comments)

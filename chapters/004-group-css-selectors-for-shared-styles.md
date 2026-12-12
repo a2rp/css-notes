@@ -178,3 +178,6 @@ Create six selector examples using commas and descendant spaces. Beside each rul
 
 | [Previous: Choose Elements with CSS Selectors](003-choose-elements-with-css-selectors.md) | [Next: Practice Choosing CSS Selectors](005-practice-choosing-css-selectors.md) |
 | --- | ---: |
+## References
+
+- [Selector list](https://developer.mozilla.org/en-US/docs/Web/CSS/Selector_list)

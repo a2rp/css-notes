@@ -172,3 +172,6 @@ Create at least four intentional mismatches between class or id values in HTML a
 
 | [Previous: Group CSS Selectors for Shared Styles](004-group-css-selectors-for-shared-styles.md) | [Next: Connect a Stylesheet to an HTML Page](006-connect-a-stylesheet-to-an-html-page.md) |
 | --- | ---: |
+## References
+
+- [Selectors and combinators](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors)

@@ -124,3 +124,6 @@ Place the same RGB color at 20%, 50%, and 80% alpha over both light and dark sur
 
 | [Previous: Choose Clear CSS Colors](012-choose-clear-css-colors.md) | [Next: Read and Build Hexadecimal Colors](014-read-and-build-hexadecimal-colors.md) |
 | --- | ---: |
+## References
+
+- [RGB colors](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgb)

@@ -118,3 +118,6 @@ Create a labeled style board for at least six border styles. Explain which style
 
 | [Previous: Build a Color Study Page](021-build-a-color-study-page.md) | [Next: Set Border Widths with CSS](023-set-border-widths-with-css.md) |
 | --- | ---: |
+## References
+
+- [CSS borders](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_borders_and_box_decorations)

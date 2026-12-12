@@ -410,3 +410,6 @@ Keep one HTML file and make two CSS versions for it. One should feel like a brig
 
 | [Previous: All chapters](../) | [Next: Read CSS Rules with Clear Syntax](002-read-css-rules-with-clear-syntax.md) |
 | --- | ---: |
+## References
+
+- [CSS basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)

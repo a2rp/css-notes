@@ -151,3 +151,6 @@ Make a short example stylesheet with intentional mistakes and a separate answer 
 
 | [Previous: Leave Clear Notes in CSS with Comments](010-leave-clear-notes-in-css-with-comments.md) | [Next: Choose Clear CSS Colors](012-choose-clear-css-colors.md) |
 | --- | ---: |
+## References
+
+- [CSS troubleshooting](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Debugging_CSS)

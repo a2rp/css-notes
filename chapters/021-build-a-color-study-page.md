@@ -177,3 +177,6 @@ For every color in your page, document its role, its CSS notation, and which tex
 
 | [Previous: Combine Background Settings with Shorthand](020-combine-background-settings-with-shorthand.md) | [Next: Draw Clear Borders Around Elements](022-draw-clear-borders-around-elements.md) |
 | --- | ---: |
+## References
+
+- [CSS color module](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_colors)

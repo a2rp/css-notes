@@ -120,3 +120,6 @@ Choose a hex value, label its red, green, and blue pairs, then create two varian
 
 | [Previous: Mix Red, Green, and Blue into CSS Colors](013-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](015-build-color-families-with-hsl-values.md) |
 | --- | ---: |
+## References
+
+- [Hexadecimal color values](https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color)

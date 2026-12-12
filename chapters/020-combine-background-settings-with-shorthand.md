@@ -120,3 +120,6 @@ Review a page with several background declarations. Remove duplicate or conflict
 
 | [Previous: Control Background Scrolling](019-control-background-scrolling.md) | [Next: Build a Color Study Page](021-build-a-color-study-page.md) |
 | --- | ---: |
+## References
+
+- [background shorthand](https://developer.mozilla.org/en-US/docs/Web/CSS/background)
