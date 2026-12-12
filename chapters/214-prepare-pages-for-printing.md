@@ -123,3 +123,6 @@ Build a page with interactive controls and a printable summary. Decide which con
 
 | [Previous: Control Scrolling with CSS](213-control-scrolling-with-css.md) | [All chapters](./) |
 | --- | ---: |
+## References
+
+- [Printing](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Printing)

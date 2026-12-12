@@ -83,3 +83,6 @@ Create a reusable card that appears in both a wide and narrow container. Decide 
 
 | [Previous: Build Responsive Grid Systems](203-build-responsive-grid-systems.md) | [Next: Serve Responsive Images for Different Screens](205-serve-responsive-images-for-different-screens.md) |
 | --- | ---: |
+## References
+
+- [Responsive design breakpoints](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries)

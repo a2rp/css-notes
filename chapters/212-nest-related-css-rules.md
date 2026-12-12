@@ -109,3 +109,6 @@ Take a deeply nested stylesheet and flatten the rules that do not belong to the 
 
 | [Previous: Organize Styles with Cascade Layers](211-organize-styles-with-cascade-layers.md) | [Next: Control Scrolling with CSS](213-control-scrolling-with-css.md) |
 | --- | ---: |
+## References
+
+- [CSS nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting)

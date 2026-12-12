@@ -89,3 +89,6 @@ Choose a breakpoint from observed text and column fit. Record what fails before 
 
 | [Previous: Provide Fallbacks with CSS Supports](200-provide-fallbacks-with-css-supports.md) | [Next: Set the Responsive Viewport](202-set-the-responsive-viewport.md) |
 | --- | ---: |
+## References
+
+- [Responsive design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)

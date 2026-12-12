@@ -277,3 +277,6 @@ Create a second color theme using custom properties. Check text, links, borders,
 
 | [Previous: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) | [Next: Adapt Components with Container Queries](209-adapt-components-with-container-queries.md) |
 | --- | ---: |
+## References
+
+- [CSS layout cookbook](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook)

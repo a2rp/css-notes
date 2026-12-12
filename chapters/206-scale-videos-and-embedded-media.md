@@ -87,3 +87,6 @@ Create a decorative video preview with an intentional crop. Keep the full playba
 
 | [Previous: Serve Responsive Images for Different Screens](205-serve-responsive-images-for-different-screens.md) | [Next: Understand Responsive CSS Frameworks](207-understand-responsive-css-frameworks.md) |
 | --- | ---: |
+## References
+
+- [aspect-ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio)

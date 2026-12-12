@@ -80,3 +80,6 @@ Sketch three viewport sizes and label the track count and layout relationships a
 
 | [Previous: Set the Responsive Viewport](202-set-the-responsive-viewport.md) | [Next: Choose Breakpoints from Content](204-choose-breakpoints-from-content.md) |
 | --- | ---: |
+## References
+
+- [CSS Grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout)

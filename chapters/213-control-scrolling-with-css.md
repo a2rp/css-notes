@@ -97,3 +97,6 @@ Create a scrollable details panel and decide whether scroll chaining should cont
 
 | [Previous: Nest Related CSS Rules](212-nest-related-css-rules.md) | [Next: Prepare Pages for Printing](214-prepare-pages-for-printing.md) |
 | --- | ---: |
+## References
+
+- [CSS overflow and scrolling](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)

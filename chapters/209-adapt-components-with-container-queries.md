@@ -98,3 +98,6 @@ Use a container query unit to scale a card heading within a defined range. Check
 
 | [Previous: Create a Responsive Field Guide Template](208-create-a-responsive-field-guide-template.md) | [Next: Use Logical Properties for Different Writing Directions](210-use-logical-properties-for-different-writing-directions.md) |
 | --- | ---: |
+## References
+
+- [Container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)

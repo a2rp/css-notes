@@ -101,3 +101,6 @@ Create a narrow vertical label using writing-mode. Ensure the surrounding layout
 
 | [Previous: Adapt Components with Container Queries](209-adapt-components-with-container-queries.md) | [Next: Organize Styles with Cascade Layers](211-organize-styles-with-cascade-layers.md) |
 | --- | ---: |
+## References
+
+- [CSS logical properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values)

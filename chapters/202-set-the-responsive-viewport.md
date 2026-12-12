@@ -74,3 +74,6 @@ Audit a small page for zoom restrictions and horizontal overflow. Keep zoom avai
 
 | [Previous: Design for Fluid Screens and Layouts](201-design-for-fluid-screens-and-layouts.md) | [Next: Build Responsive Grid Systems](203-build-responsive-grid-systems.md) |
 | --- | ---: |
+## References
+
+- [Viewport meta element](https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag)

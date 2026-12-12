@@ -78,3 +78,6 @@ Compare two approaches for a small project. Consider learning cost, customizatio
 
 | [Previous: Scale Videos and Embedded Media](206-scale-videos-and-embedded-media.md) | [Next: Create a Responsive Field Guide Template](208-create-a-responsive-field-guide-template.md) |
 | --- | ---: |
+## References
+
+- [CSS frameworks](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS)

@@ -84,3 +84,6 @@ Audit a page for oversized image files, missing dimensions, and images that shou
 
 | [Previous: Choose Breakpoints from Content](204-choose-breakpoints-from-content.md) | [Next: Scale Videos and Embedded Media](206-scale-videos-and-embedded-media.md) |
 | --- | ---: |
+## References
+
+- [Responsive images](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Responsive_images)

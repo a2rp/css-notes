@@ -102,3 +102,6 @@ Create conflicting rules in two layers with different selector specificity. Pred
 
 | [Previous: Use Logical Properties for Different Writing Directions](210-use-logical-properties-for-different-writing-directions.md) | [Next: Nest Related CSS Rules](212-nest-related-css-rules.md) |
 | --- | ---: |
+## References
+
+- [Cascade layers](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer)
