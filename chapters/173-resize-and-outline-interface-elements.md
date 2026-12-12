@@ -84,3 +84,6 @@ Make two identical boxes, using a border on one and an outline on the other. Com
 
 | [Previous: Separate Columns with Rules](172-separate-columns-with-rules.md) | [Next: Reuse Values with CSS Custom Properties](174-reuse-values-with-css-custom-properties.md) |
 | --- | ---: |
+## References
+
+- [resize](https://developer.mozilla.org/en-US/docs/Web/CSS/resize)

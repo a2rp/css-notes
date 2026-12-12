@@ -94,3 +94,6 @@ Create a small demo with three labeled focal positions. Show how the crop change
 
 | [Previous: Fit Images into Fixed Frames with Object Fit](161-fit-images-into-fixed-frames-with-object-fit.md) | [Next: Mask Elements with CSS](163-mask-elements-with-css.md) |
 | --- | ---: |
+## References
+
+- [object-position](https://developer.mozilla.org/en-US/docs/Web/CSS/object-position)

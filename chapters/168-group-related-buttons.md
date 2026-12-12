@@ -125,3 +125,6 @@ Make a compact three-option segmented control. Check that keyboard focus remains
 
 | [Previous: Design Responsive Button States](167-design-responsive-button-states.md) | [Next: Navigate Multi-page Results](169-navigate-multi-page-results.md) |
 | --- | ---: |
+## References
+
+- [ARIA toolbar role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/toolbar_role)

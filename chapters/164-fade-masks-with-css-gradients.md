@@ -96,3 +96,6 @@ Make a visual preview of a long card description. Add an explicit control or des
 
 | [Previous: Mask Elements with CSS](163-mask-elements-with-css.md) | [Next: Shape Masks with SVG](165-shape-masks-with-svg.md) |
 | --- | ---: |
+## References
+
+- [mask-image](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-image)

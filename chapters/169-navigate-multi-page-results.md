@@ -105,3 +105,6 @@ Make pagination wrap on small screens while keeping the current page and Previou
 
 | [Previous: Group Related Buttons](168-group-related-buttons.md) | [Next: Style Current and Nearby Pages](170-style-current-and-nearby-pages.md) |
 | --- | ---: |
+## References
+
+- [Pagination design pattern](https://www.w3.org/WAI/ARIA/apg/patterns/)

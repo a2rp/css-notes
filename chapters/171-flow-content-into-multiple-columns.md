@@ -97,3 +97,6 @@ Show the same set of information once as continuous multicolumn text and once as
 
 | [Previous: Style Current and Nearby Pages](170-style-current-and-nearby-pages.md) | [Next: Separate Columns with Rules](172-separate-columns-with-rules.md) |
 | --- | ---: |
+## References
+
+- [CSS multicol layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_multicol_layout)

@@ -109,3 +109,6 @@ Design one short hint and one longer explanation. Use a tooltip for the short hi
 
 | [Previous: Configure CSS Animation Properties](151-configure-css-animation-properties.md) | [Next: Add Directional Arrows to CSS Tooltips](153-add-directional-arrows-to-css-tooltips.md) |
 | --- | ---: |
+## References
+
+- [:hover and :focus](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)

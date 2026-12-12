@@ -105,3 +105,6 @@ Build a page with one animation and a text panel that lists its configured prope
 
 | [Previous: Control CSS Animation Timing](150-control-css-animation-timing.md) | [Next: Reveal Helpful CSS Tooltips](152-reveal-helpful-css-tooltips.md) |
 | --- | ---: |
+## References
+
+- [animation shorthand](https://developer.mozilla.org/en-US/docs/Web/CSS/animation)

@@ -113,3 +113,6 @@ Create a small image gallery with a restrained hover effect, keyboard-accessible
 
 | [Previous: Style Images for Responsive Pages](154-style-images-for-responsive-pages.md) | [Next: Reveal Image Details on Hover and Focus](156-reveal-image-details-on-hover-and-focus.md) |
 | --- | ---: |
+## References
+
+- [filter](https://developer.mozilla.org/en-US/docs/Web/CSS/filter)

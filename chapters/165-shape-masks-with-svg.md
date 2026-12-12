@@ -99,3 +99,6 @@ Create a CSS mask asset and an inline SVG mask for similar shapes. Compare scala
 
 | [Previous: Fade Masks with CSS Gradients](164-fade-masks-with-css-gradients.md) | [Next: Design Clear CSS Buttons](166-design-clear-css-buttons.md) |
 | --- | ---: |
+## References
+
+- [SVG and CSS masking](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_masking)

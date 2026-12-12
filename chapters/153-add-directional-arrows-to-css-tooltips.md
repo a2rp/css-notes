@@ -104,3 +104,6 @@ Style a tooltip with a custom property for its surface color and arrow size. Kee
 
 | [Previous: Reveal Helpful CSS Tooltips](152-reveal-helpful-css-tooltips.md) | [Next: Style Images for Responsive Pages](154-style-images-for-responsive-pages.md) |
 | --- | ---: |
+## References
+
+- [CSS borders and generated content](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_borders_and_box_decorations)

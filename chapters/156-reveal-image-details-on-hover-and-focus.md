@@ -120,3 +120,6 @@ Test the gallery with keyboard and screen reader. Ensure each link has a useful 
 
 | [Previous: Apply Visual Effects to Images](155-apply-visual-effects-to-images.md) | [Next: Show Images in a Responsive Dialog](157-show-images-in-a-responsive-dialog.md) |
 | --- | ---: |
+## References
+
+- [:focus-within](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-within)

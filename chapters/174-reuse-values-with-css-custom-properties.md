@@ -96,3 +96,6 @@ Find repeated literal colors and spacing values in a small stylesheet. Replace r
 
 | [Previous: Resize and Outline Interface Elements](173-resize-and-outline-interface-elements.md) | [Next: Override Custom Properties by Scope](175-override-custom-properties-by-scope.md) |
 | --- | ---: |
+## References
+
+- [Using CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties)

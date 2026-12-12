@@ -118,3 +118,6 @@ Review a page's controls. Replace non-semantic clickable elements with native co
 
 | [Previous: Shape Masks with SVG](165-shape-masks-with-svg.md) | [Next: Design Responsive Button States](167-design-responsive-button-states.md) |
 | --- | ---: |
+## References
+
+- [button element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)

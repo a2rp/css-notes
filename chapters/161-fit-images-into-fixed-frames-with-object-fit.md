@@ -106,3 +106,6 @@ Create a responsive grid with a consistent aspect ratio. Use `object-fit` for im
 
 | [Previous: Wrap Text around CSS Image Shapes](160-wrap-text-around-css-image-shapes.md) | [All chapters](./) |
 | --- | ---: |
+## References
+
+- [object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit)

@@ -100,3 +100,6 @@ Create two competing token declarations with different scopes. Use developer too
 
 | [Previous: Reuse Values with CSS Custom Properties](174-reuse-values-with-css-custom-properties.md) | [Next: Update CSS Custom Properties with JavaScript](176-update-css-custom-properties-with-javascript.md) |
 | --- | ---: |
+## References
+
+- [Custom property scoping](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties#inheritance_of_custom_properties)

@@ -108,3 +108,6 @@ Create a current, hovered, focused, and resting link. Make every state distingui
 
 | [Previous: Navigate Multi-page Results](169-navigate-multi-page-results.md) | [Next: Flow Content into Multiple Columns](171-flow-content-into-multiple-columns.md) |
 | --- | ---: |
+## References
+
+- [aria-current attribute](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-current)

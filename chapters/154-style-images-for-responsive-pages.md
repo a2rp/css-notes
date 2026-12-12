@@ -116,3 +116,6 @@ Create left-aligned, centered, and full-bleed image examples. Keep captions and 
 
 | [Previous: Add Directional Arrows to CSS Tooltips](153-add-directional-arrows-to-css-tooltips.md) | [Next: Apply Visual Effects to Images](155-apply-visual-effects-to-images.md) |
 | --- | ---: |
+## References
+
+- [Responsive images](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Responsive_images)

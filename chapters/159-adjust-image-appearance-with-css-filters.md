@@ -102,3 +102,6 @@ Apply a blur to a large number of images, record rendering behavior, and reduce 
 
 | [Previous: Center Images within Their Containers](158-center-images-within-their-containers.md) | [Next: Wrap Text around CSS Image Shapes](160-wrap-text-around-css-image-shapes.md) |
 | --- | ---: |
+## References
+
+- [CSS filter effects](https://developer.mozilla.org/en-US/docs/Web/CSS/filter)

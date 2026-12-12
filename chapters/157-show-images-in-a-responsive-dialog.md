@@ -122,3 +122,6 @@ Connect open and close controls, verify Escape closes the native dialog, and ret
 
 | [Previous: Reveal Image Details on Hover and Focus](156-reveal-image-details-on-hover-and-focus.md) | [Next: Center Images within Their Containers](158-center-images-within-their-containers.md) |
 | --- | ---: |
+## References
+
+- [dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog)

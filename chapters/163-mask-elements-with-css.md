@@ -88,3 +88,6 @@ Show an alpha mask, a gradient mask, and a clip path. Add labels explaining the 
 
 | [Previous: Set Image Focal Points with Object Position](162-set-image-focal-points-with-object-position.md) | [Next: Fade Masks with CSS Gradients](164-fade-masks-with-css-gradients.md) |
 | --- | ---: |
+## References
+
+- [CSS masking](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_masking)

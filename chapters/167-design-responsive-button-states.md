@@ -104,3 +104,6 @@ Add a short transition to a button, then reduce or remove it when the user prefe
 
 | [Previous: Design Clear CSS Buttons](166-design-clear-css-buttons.md) | [Next: Group Related Buttons](168-group-related-buttons.md) |
 | --- | ---: |
+## References
+
+- [:active pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)

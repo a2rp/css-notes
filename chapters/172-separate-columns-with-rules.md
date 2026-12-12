@@ -80,3 +80,6 @@ Choose a column count, width, gap, and rule for a long article. Explain how each
 
 | [Previous: Flow Content into Multiple Columns](171-flow-content-into-multiple-columns.md) | [Next: Resize and Outline Interface Elements](173-resize-and-outline-interface-elements.md) |
 | --- | ---: |
+## References
+
+- [column-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/column-rule)

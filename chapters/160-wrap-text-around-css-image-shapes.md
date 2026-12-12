@@ -111,3 +111,6 @@ Build a long-form article with an image shape on desktop and a normal block imag
 
 | [Previous: Adjust Image Appearance with CSS Filters](159-adjust-image-appearance-with-css-filters.md) | [Next: Fit Images into Fixed Frames with Object Fit](161-fit-images-into-fixed-frames-with-object-fit.md) |
 | --- | ---: |
+## References
+
+- [shape-outside](https://developer.mozilla.org/en-US/docs/Web/CSS/shape-outside)

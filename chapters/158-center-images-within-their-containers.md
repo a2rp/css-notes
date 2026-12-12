@@ -118,3 +118,6 @@ Create three panels demonstrating auto margins, flexbox, and grid centering. Add
 
 | [Previous: Show Images in a Responsive Dialog](157-show-images-in-a-responsive-dialog.md) | [Next: Adjust Image Appearance with CSS Filters](159-adjust-image-appearance-with-css-filters.md) |
 | --- | ---: |
+## References
+
+- [object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit)
