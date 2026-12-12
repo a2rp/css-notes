@@ -100,3 +100,6 @@ Create a segmented indicator that changes in steps, with a textual value so the 
 
 | [Previous: Animate State Changes with CSS Transitions](147-animate-state-changes-with-css-transitions.md) | [Next: Create Repeating Motion with CSS Animations](149-create-repeating-motion-with-css-animations.md) |
 | --- | ---: |
+## References
+
+- [transition-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-timing-function)

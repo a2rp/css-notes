@@ -100,3 +100,6 @@ Build a diagram-like demo that labels the content, padding, and border areas and
 
 | [Previous: Size CSS Background Images](127-size-css-background-images.md) | [Next: Clip CSS Background Paint](129-clip-css-background-paint.md) |
 | --- | ---: |
+## References
+
+- [background-origin](https://developer.mozilla.org/en-US/docs/Web/CSS/background-origin)

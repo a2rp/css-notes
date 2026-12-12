@@ -113,3 +113,6 @@ Design a page with one informative image and one decorative image. Use HTML and 
 
 | [Previous: Decorate Frames with Border Images](125-decorate-frames-with-border-images.md) | [Next: Size CSS Background Images](127-size-css-background-images.md) |
 | --- | ---: |
+## References
+
+- [Multiple background layers](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_backgrounds_and_borders/Using_multiple_backgrounds)

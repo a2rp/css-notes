@@ -113,3 +113,6 @@ Create a grid that demonstrates scale factors 0.9, 1, 1.05, and 1.2. Add enough 
 
 | [Previous: Move and Rotate Elements in Two Dimensions](139-move-and-rotate-elements-in-two-dimensions.md) | [Next: Skew Shapes with Two-Dimensional Transforms](141-skew-shapes-with-two-dimensional-transforms.md) |
 | --- | ---: |
+## References
+
+- [scale](https://developer.mozilla.org/en-US/docs/Web/CSS/scale)

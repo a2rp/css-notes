@@ -142,3 +142,6 @@ Calculate angles for five panels and position each evenly. Show the angle values
 
 | [Previous: Arrange Faces into a CSS Cube](145-arrange-faces-into-a-css-cube.md) | [Next: Animate State Changes with CSS Transitions](147-animate-state-changes-with-css-transitions.md) |
 | --- | ---: |
+## References
+
+- [CSS 3D transforms](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transforms/Using_CSS_transforms)

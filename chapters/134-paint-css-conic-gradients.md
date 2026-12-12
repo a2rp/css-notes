@@ -122,3 +122,6 @@ Create a radial, linear, and conic gradient panel. Label each technique and give
 
 | [Previous: Create Radial CSS Gradients](133-create-radial-css-gradients.md) | [Next: Add Depth with CSS Shadows](135-add-depth-with-css-shadows.md) |
 | --- | ---: |
+## References
+
+- [conic-gradient()](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/conic-gradient)

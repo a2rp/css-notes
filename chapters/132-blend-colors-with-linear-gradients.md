@@ -122,3 +122,6 @@ Build three cards using a directional gradient, hard-stop gradient, and repeatin
 
 | [Previous: Name Colors with CSS Keywords](131-name-colors-with-css-keywords.md) | [Next: Create Radial CSS Gradients](133-create-radial-css-gradients.md) |
 | --- | ---: |
+## References
+
+- [linear-gradient()](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient)

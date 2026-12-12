@@ -111,3 +111,6 @@ Measure the font files a page downloads. Remove unused faces, preserve a readabl
 
 | [Previous: Keep Long Text Readable](137-keep-long-text-readable.md) | [Next: Move and Rotate Elements in Two Dimensions](139-move-and-rotate-elements-in-two-dimensions.md) |
 | --- | ---: |
+## References
+
+- [@font-face](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face)

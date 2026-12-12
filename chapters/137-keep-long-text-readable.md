@@ -109,3 +109,6 @@ Test a page with long translated strings and right-to-left text. Use wrapping an
 
 | [Previous: Layer and Shape Box Shadows](136-layer-and-shape-box-shadows.md) | [Next: Load Custom Fonts Responsibly](138-load-custom-fonts-responsibly.md) |
 | --- | ---: |
+## References
+
+- [overflow-wrap](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap)

@@ -104,3 +104,6 @@ Style a custom control for forced-colors mode with system color keywords. Test f
 
 | [Previous: Choose Colors for CSS Interfaces](130-choose-colors-for-css-interfaces.md) | [Next: Blend Colors with Linear Gradients](132-blend-colors-with-linear-gradients.md) |
 | --- | ---: |
+## References
+
+- [Named colors](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color)

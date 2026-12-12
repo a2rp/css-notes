@@ -115,3 +115,6 @@ Review a component's transitions. Keep only purposeful properties and make the r
 
 | [Previous: Position Panels Around a 3D Carousel](146-position-panels-around-a-3d-carousel.md) | [Next: Shape Motion with Transition Timing Functions](148-shape-motion-with-transition-timing-functions.md) |
 | --- | ---: |
+## References
+
+- [CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions)

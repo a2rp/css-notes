@@ -97,3 +97,6 @@ Write one animation in shorthand, then rewrite it as longhands. Add a text expla
 
 | [Previous: Create Repeating Motion with CSS Animations](149-create-repeating-motion-with-css-animations.md) | [Next: Configure CSS Animation Properties](151-configure-css-animation-properties.md) |
 | --- | ---: |
+## References
+
+- [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)

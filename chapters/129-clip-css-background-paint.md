@@ -117,3 +117,6 @@ Build a two-layer card and assign different origin and clip values to each image
 
 | [Previous: Set the Background Painting Origin](128-set-the-background-painting-origin.md) | [Next: Choose Colors for CSS Interfaces](130-choose-colors-for-css-interfaces.md) |
 | --- | ---: |
+## References
+
+- [background-clip](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip)

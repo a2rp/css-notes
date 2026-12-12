@@ -126,3 +126,6 @@ Use a custom property and a responsive maximum so the cube scales down on narrow
 
 | [Previous: Build an Interactive Flip Card](144-build-an-interactive-flip-card.md) | [Next: Position Panels Around a 3D Carousel](146-position-panels-around-a-3d-carousel.md) |
 | --- | ---: |
+## References
+
+- [transform-style](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-style)

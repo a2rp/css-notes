@@ -111,3 +111,6 @@ Review a page with multiple shadows. Remove unnecessary effects, preserve import
 
 | [Previous: Paint CSS Conic Gradients](134-paint-css-conic-gradients.md) | [Next: Layer and Shape Box Shadows](136-layer-and-shape-box-shadows.md) |
 | --- | ---: |
+## References
+
+- [CSS box and text shadows](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_backgrounds_and_borders/Box-shadow)

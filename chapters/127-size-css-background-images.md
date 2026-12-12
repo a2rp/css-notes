@@ -114,3 +114,6 @@ Combine a repeating texture with a cover photograph. Set each layer's size, posi
 
 | [Previous: Layer Images and Colors in CSS Backgrounds](126-layer-images-and-colors-in-css-backgrounds.md) | [Next: Set the Background Painting Origin](128-set-the-background-painting-origin.md) |
 | --- | ---: |
+## References
+
+- [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size)

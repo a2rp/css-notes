@@ -101,3 +101,6 @@ Demonstrate parent perspective and `perspective()` on separate objects. Document
 
 | [Previous: Arrange Elements in Three Dimensions](142-arrange-elements-in-three-dimensions.md) | [Next: Build an Interactive Flip Card](144-build-an-interactive-flip-card.md) |
 | --- | ---: |
+## References
+
+- [perspective](https://developer.mozilla.org/en-US/docs/Web/CSS/perspective)

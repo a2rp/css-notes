@@ -101,3 +101,6 @@ Use named transforms to make an example, then inspect its computed matrix in dev
 
 | [Previous: Scale Elements Without Changing Their Layout](140-scale-elements-without-changing-their-layout.md) | [Next: Arrange Elements in Three Dimensions](142-arrange-elements-in-three-dimensions.md) |
 | --- | ---: |
+## References
+
+- [transform functions](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function)

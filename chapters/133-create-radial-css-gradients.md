@@ -123,3 +123,6 @@ Create a subtle repeating radial texture for a card. Test it with body text and 
 
 | [Previous: Blend Colors with Linear Gradients](132-blend-colors-with-linear-gradients.md) | [Next: Paint CSS Conic Gradients](134-paint-css-conic-gradients.md) |
 | --- | ---: |
+## References
+
+- [radial-gradient()](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/radial-gradient)

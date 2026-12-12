@@ -106,3 +106,6 @@ Choose a component with text over a color or image. Evaluate each state, adjust 
 
 | [Previous: Clip CSS Background Paint](129-clip-css-background-paint.md) | [Next: Name Colors with CSS Keywords](131-name-colors-with-css-keywords.md) |
 | --- | ---: |
+## References
+
+- [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)

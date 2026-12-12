@@ -114,3 +114,6 @@ Create an animation with four stages and explain the role of each percentage sto
 
 | [Previous: Shape Motion with Transition Timing Functions](148-shape-motion-with-transition-timing-functions.md) | [Next: Control CSS Animation Timing](150-control-css-animation-timing.md) |
 | --- | ---: |
+## References
+
+- [CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations)

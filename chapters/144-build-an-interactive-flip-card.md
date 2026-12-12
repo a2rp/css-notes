@@ -133,3 +133,6 @@ Add reduced-motion styles and verify that opening the disclosure still changes t
 
 | [Previous: Add Depth with CSS Perspective](143-add-depth-with-css-perspective.md) | [Next: Arrange Faces into a CSS Cube](145-arrange-faces-into-a-css-cube.md) |
 | --- | ---: |
+## References
+
+- [backface-visibility](https://developer.mozilla.org/en-US/docs/Web/CSS/backface-visibility)

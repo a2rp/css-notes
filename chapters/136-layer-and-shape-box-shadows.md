@@ -95,3 +95,6 @@ Place a transparent cutout image and a rectangular card side by side. Compare bo
 
 | [Previous: Add Depth with CSS Shadows](135-add-depth-with-css-shadows.md) | [Next: Keep Long Text Readable](137-keep-long-text-readable.md) |
 | --- | ---: |
+## References
+
+- [box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow)
