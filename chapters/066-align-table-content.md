@@ -141,3 +141,6 @@ Create a table whose text uses logical alignment. Test it in left-to-right and r
 
 | [Previous: Size Table Columns and Rows](065-size-table-columns-and-rows.md) | [Next: Highlight Table Data with Style](067-highlight-table-data-with-style.md) |
 | --- | ---: |
+## References
+
+- [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align)

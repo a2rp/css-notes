@@ -132,3 +132,6 @@ Build the same set of tags using inline-block and flexbox. Compare spacing, wrap
 
 | [Previous: Make Wide Tables Work on Small Screens](068-make-wide-tables-work-on-small-screens.md) | [Next: Hide or Remove Content with CSS](070-hide-or-remove-content-with-css.md) |
 | --- | ---: |
+## References
+
+- [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)

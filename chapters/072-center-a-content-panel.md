@@ -119,3 +119,6 @@ Create three versions of one card: centered with auto margins, centered with fle
 
 | [Previous: Set a Comfortable Content Width](071-set-a-comfortable-content-width.md) | [Next: Place Elements with Positioning](073-place-elements-with-positioning.md) |
 | --- | ---: |
+## References
+
+- [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)

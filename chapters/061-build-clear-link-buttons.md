@@ -148,3 +148,6 @@ Build a small settings panel with one link to a details page and two buttons for
 
 | [Previous: Style Links for Every State](060-style-links-for-every-state.md) | [Next: Shape Readable Lists](062-shape-readable-lists.md) |
 | --- | ---: |
+## References
+
+- [CSS buttons](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)

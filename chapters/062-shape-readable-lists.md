@@ -164,3 +164,6 @@ Create a list of supplies for a small project. Style the markers and item spacin
 
 | [Previous: Build Clear Link Buttons](061-build-clear-link-buttons.md) | [Next: Build a Responsive Navigation Menu](063-build-a-responsive-navigation-menu.md) |
 | --- | ---: |
+## References
+
+- [list-style](https://developer.mozilla.org/en-US/docs/Web/CSS/list-style)

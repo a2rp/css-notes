@@ -171,3 +171,6 @@ Review the page for semantic headings, readable link styling, visible focus, ade
 
 | [Previous: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) | [Next: Add Icons to an Interface](057-add-icons-to-an-interface.md) |
 | --- | ---: |
+## References
+
+- [Styling text](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling)

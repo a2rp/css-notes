@@ -143,3 +143,6 @@ Make two versions of the same small data table. Use many borders in one and rest
 
 | [Previous: Align Table Content](066-align-table-content.md) | [Next: Make Wide Tables Work on Small Screens](068-make-wide-tables-work-on-small-screens.md) |
 | --- | ---: |
+## References
+
+- [background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color)

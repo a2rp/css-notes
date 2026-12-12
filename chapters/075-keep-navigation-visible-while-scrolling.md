@@ -117,3 +117,6 @@ Create a sticky page header and several in-page links. Use scroll positioning so
 
 | [Previous: Anchor Overlays to a Container](074-anchor-overlays-to-a-container.md) | [Next: Adjust Element Position with Offsets](076-adjust-element-position-with-offsets.md) |
 | --- | ---: |
+## References
+
+- [position: sticky](https://developer.mozilla.org/en-US/docs/Web/CSS/position#sticky_positioning)

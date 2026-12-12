@@ -163,3 +163,6 @@ Create one always-visible wrapping menu and one narrow-screen vertical menu. Tes
 
 | [Previous: Shape Readable Lists](062-shape-readable-lists.md) | [Next: Style Data Tables for Reading](064-style-data-tables-for-reading.md) |
 | --- | ---: |
+## References
+
+- [Responsive navigation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)

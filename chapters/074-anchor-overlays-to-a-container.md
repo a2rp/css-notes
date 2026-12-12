@@ -145,3 +145,6 @@ Create an image preview with a centered play button. Keep the button keyboard ac
 
 | [Previous: Place Elements with Positioning](073-place-elements-with-positioning.md) | [Next: Keep Navigation Visible While Scrolling](075-keep-navigation-visible-while-scrolling.md) |
 | --- | ---: |
+## References
+
+- [Containing block](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_display/Containing_block)

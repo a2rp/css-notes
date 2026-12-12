@@ -103,3 +103,6 @@ Create a code block and explanatory prose. Use appropriate font shorthands, fall
 
 | [Previous: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) | [Next: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) |
 | --- | ---: |
+## References
+
+- [font shorthand](https://developer.mozilla.org/en-US/docs/Web/CSS/font)

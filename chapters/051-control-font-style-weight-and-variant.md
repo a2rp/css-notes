@@ -109,3 +109,6 @@ Start with decorative `<b>` and `<i>` elements used everywhere. Replace meaningf
 
 | [Previous: Build Reliable Font Fallbacks](050-build-reliable-font-fallbacks.md) | [Next: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) |
 | --- | ---: |
+## References
+
+- [font-style, font-weight, and font-variant](https://developer.mozilla.org/en-US/docs/Web/CSS/font)

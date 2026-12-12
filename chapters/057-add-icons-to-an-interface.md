@@ -122,3 +122,6 @@ Add a decorative pseudo-element marker to a link. Verify that its meaning is not
 
 | [Previous: Build a Typography-Focused Story Page](056-build-a-typography-focused-story-page.md) | [Next: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) |
 | --- | ---: |
+## References
+
+- [CSS generated content and icons](https://developer.mozilla.org/en-US/docs/Web/CSS/::before)

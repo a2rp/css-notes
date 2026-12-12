@@ -163,3 +163,6 @@ Build a weekly timetable with a wide session column and narrow time column. Use 
 
 | [Previous: Style Data Tables for Reading](064-style-data-tables-for-reading.md) | [Next: Align Table Content](066-align-table-content.md) |
 | --- | ---: |
+## References
+
+- [table-layout](https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout)

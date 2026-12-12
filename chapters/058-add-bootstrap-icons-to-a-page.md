@@ -135,3 +135,6 @@ Use an icon font for several repeated interface symbols and an SVG for a custom 
 
 | [Previous: Add Icons to an Interface](057-add-icons-to-an-interface.md) | [Next: Use Google Material Symbols in CSS](059-use-google-material-symbols-in-css.md) |
 | --- | ---: |
+## References
+
+- [Bootstrap Icons](https://icons.getbootstrap.com/)

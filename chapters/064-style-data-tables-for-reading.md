@@ -153,3 +153,6 @@ Create a deliberately crowded table, then improve it with padding, header contra
 
 | [Previous: Build a Responsive Navigation Menu](063-build-a-responsive-navigation-menu.md) | [Next: Size Table Columns and Rows](065-size-table-columns-and-rows.md) |
 | --- | ---: |
+## References
+
+- [Styling tables](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_tables)

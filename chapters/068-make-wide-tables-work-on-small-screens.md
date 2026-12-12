@@ -107,3 +107,6 @@ Create a wide comparison table. Decide which columns are essential, then make th
 
 | [Previous: Highlight Table Data with Style](067-highlight-table-data-with-style.md) | [Next: Control How Elements Join Layout](069-control-how-elements-join-layout.md) |
 | --- | ---: |
+## References
+
+- [Overflow in CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)

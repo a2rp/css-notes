@@ -152,3 +152,6 @@ Create a list of external resources. Make each destination clear from its label,
 
 | [Previous: Use Google Material Symbols in CSS](059-use-google-material-symbols-in-css.md) | [Next: Build Clear Link Buttons](061-build-clear-link-buttons.md) |
 | --- | ---: |
+## References
+
+- [:link and :visited pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/:link)

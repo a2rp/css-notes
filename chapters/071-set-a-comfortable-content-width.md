@@ -133,3 +133,6 @@ Create a card with a source image, heading, and description. Keep the image insi
 
 | [Previous: Hide or Remove Content with CSS](070-hide-or-remove-content-with-css.md) | [Next: Center a Content Panel](072-center-a-content-panel.md) |
 | --- | ---: |
+## References
+
+- [max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/max-width)

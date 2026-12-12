@@ -104,3 +104,6 @@ Review your page's smallest text. Increase any content that is difficult to read
 
 | [Previous: Control Font Style, Weight, and Variant](051-control-font-style-weight-and-variant.md) | [Next: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) |
 | --- | ---: |
+## References
+
+- [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size)

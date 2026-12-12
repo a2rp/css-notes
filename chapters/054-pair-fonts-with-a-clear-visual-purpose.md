@@ -114,3 +114,6 @@ Define custom properties for display, body, and code families. Use no more famil
 
 | [Previous: Load a Google Font for a Page](053-load-a-google-font-for-a-page.md) | [Next: Set Several Font Properties with Shorthand](055-set-several-font-properties-with-shorthand.md) |
 | --- | ---: |
+## References
+
+- [Web fonts](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts)

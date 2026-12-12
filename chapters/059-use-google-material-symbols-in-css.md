@@ -184,3 +184,6 @@ Create an icon toolbar and test it with the font request blocked. Describe what 
 
 | [Previous: Add Bootstrap Icons to a Page](058-add-bootstrap-icons-to-a-page.md) | [Next: Style Links for Every State](060-style-links-for-every-state.md) |
 | --- | ---: |
+## References
+
+- [Material Symbols guide](https://developers.google.com/fonts/docs/material_symbols)

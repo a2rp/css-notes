@@ -112,3 +112,6 @@ Compare a page using a hosted font with one using only system fonts. Note the vi
 
 | [Previous: Choose Responsive Font Sizes](052-choose-responsive-font-sizes.md) | [Next: Pair Fonts with a Clear Visual Purpose](054-pair-fonts-with-a-clear-visual-purpose.md) |
 | --- | ---: |
+## References
+
+- [Google Fonts CSS API](https://developers.google.com/fonts/docs/css2)

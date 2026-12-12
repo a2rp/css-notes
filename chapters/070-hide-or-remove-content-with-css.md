@@ -124,3 +124,6 @@ Create three sample boxes and hide them with `display: none`, `visibility: hidde
 
 | [Previous: Control How Elements Join Layout](069-control-how-elements-join-layout.md) | [Next: Set a Comfortable Content Width](071-set-a-comfortable-content-width.md) |
 | --- | ---: |
+## References
+
+- [visibility](https://developer.mozilla.org/en-US/docs/Web/CSS/visibility)
